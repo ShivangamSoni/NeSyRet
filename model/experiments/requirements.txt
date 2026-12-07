@@ -1,0 +1,16 @@
+# Python 3.12
+numpy>=2.0
+pandas>=2.2
+scipy>=1.14
+scikit-learn>=1.5
+torch>=2.4
+transformers>=4.45
+sentence-transformers>=3.0
+rank-bm25>=0.2
+matplotlib>=3.9
+requests>=2.32
+Pillow>=10.0
+tqdm>=4.66
+pyyaml>=6.0
+# attribute extraction and the VLM baselines through the provider's API
+google-genai>=1.0

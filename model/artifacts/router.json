@@ -1,0 +1,7 @@
+{
+ "encoder": "sentence-transformers/all-mpnet-base-v2",
+ "target": "definition + grade-2 criteria",
+ "min_cosine": 0.4,
+ "min_margin": 0.02,
+ "note": "thresholds fixed on the development paraphrases before any evaluation paraphrase existed"
+}

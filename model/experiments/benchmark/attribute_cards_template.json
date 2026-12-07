@@ -1,0 +1,305 @@
+{
+ "_mapper": "<initial>",
+ "_date": "<yyyy-mm-dd>",
+ "_instructions": "benchmark/ATTRIBUTE_MAPPING.md",
+ "A01": {
+  "question": "a woman or girl is depicted in the image or referred to in the text",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A02": {
+  "question": "the text generalises about women or girls as a group (women are..., girls always...)",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A03": {
+  "question": "a man is depicted or referred to",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A04": {
+  "question": "a couple or a relationship is the subject (husband/wife, boyfriend/girlfriend, dating)",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A05": {
+  "question": "a kitchen, cooking or food preparation is shown or mentioned",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A06": {
+  "question": "cleaning, laundry or household chores are shown or mentioned",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A07": {
+  "question": "the text orders or expects a woman to cook, clean, serve or make a sandwich",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A08": {
+  "question": "a woman is portrayed as a servant, an appliance or property",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A09": {
+  "question": "women or a woman are called stupid, dumb, illogical or unable to understand",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A10": {
+  "question": "women driving badly or a driving failure is the joke",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A11": {
+  "question": "a blonde joke or the dumb-blonde stereotype",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A12": {
+  "question": "a woman failing at a simple practical or technical task",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A13": {
+  "question": "a workplace, office, job, boss or profession is the setting or subject",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A14": {
+  "question": "a woman is shown or described as a boss, leader or professional",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A15": {
+  "question": "a woman is said to be hired, promoted or successful because of looks, sex or a quota",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A16": {
+  "question": "the meme claims women are unfit for a job, leadership or technical work",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A17": {
+  "question": "the image or text focuses on a woman's breasts, buttocks, cleavage or body as sexual",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A18": {
+  "question": "a woman in revealing clothing, underwear or a bikini",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A19": {
+  "question": "women or their bodies are rated, ranked or compared",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A20": {
+  "question": "sex with a woman is framed as a prize, reward, achievement or something owed",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A21": {
+  "question": "the meme frames women as available for sex or existing for sex",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A22": {
+  "question": "a woman is called or shown as ugly",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A23": {
+  "question": "a woman is mocked for being fat or thin",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A24": {
+  "question": "a woman is mocked for being old",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A25": {
+  "question": "makeup or a made-up face is mocked",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A26": {
+  "question": "a woman is told to obey, be quiet, shut up or know her place",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A27": {
+  "question": "a woman is punished, threatened or mocked for talking back, refusing, leaving or having opinions",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A28": {
+  "question": "an independent, single or career woman is mocked as lonely, bitter or a failure",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A29": {
+  "question": "a woman is portrayed as wanting money, marrying or dating for money, or as a gold digger",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A30": {
+  "question": "a woman spending a man's money or shopping at his expense",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A31": {
+  "question": "women are portrayed as cheating, lying or manipulative",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A32": {
+  "question": "feminism or feminists are mentioned",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A33": {
+  "question": "feminists or feminism are ridiculed, insulted or called hypocritical",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A34": {
+  "question": "claims of equal rights or equality are mocked",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A35": {
+  "question": "the image shows an angry, shouting or crying woman labelled as triggered or hysterical",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A36": {
+  "question": "the words slut, whore, hoe, thot or a similar insult appear or are implied",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A37": {
+  "question": "a woman's sexual history, body count or virginity is discussed",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A38": {
+  "question": "a woman's clothing is treated as a sexual invitation or as asking for it",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A39": {
+  "question": "physical violence against a woman is shown (hitting, injury, bruises, a black eye)",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A40": {
+  "question": "the text threatens, jokes about or approves hitting, beating or killing a woman",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A41": {
+  "question": "rape or sexual coercion is referred to",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A42": {
+  "question": "domestic violence is framed as punishment, deserved or funny",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A43": {
+  "question": "an injured or hurt woman is played for laughs",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A44": {
+  "question": "women or a woman are called crazy, hysterical, bipolar or irrational",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A45": {
+  "question": "menstruation, periods or hormones are referred to as an explanation of behaviour",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A46": {
+  "question": "a woman is portrayed as impossible to argue with, a drama queen or overreacting",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A47": {
+  "question": "the overall tone is mocking, contemptuous or derogatory towards women",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A48": {
+  "question": "the meme criticises, reverses or makes fun of a sexist stereotype (counter-speech)",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A49": {
+  "question": "the meme is neutral or self-deprecating and does not target women",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ },
+ "A50": {
+  "question": "the target of the joke is a man, not a woman",
+  "primary": "",
+  "secondary": [],
+  "note": ""
+ }
+}

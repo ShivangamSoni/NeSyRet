@@ -1,0 +1,28 @@
+{
+ "collection": "mami_test",
+ "n": 1000,
+ "systems": [
+  "B1 bm25_text",
+  "B1 bm25_text+cap",
+  "B2 dense_text+cap",
+  "B3 clip_img",
+  "B3 clip_txt",
+  "B3 clip_sum",
+  "B5 bm25_text+cap+concepts",
+  "B6 bm25_qexp",
+  "B7 category",
+  "B8 vlm_qwen3-vl-8b",
+  "B8d gemma4-31b local (Ollama, no-think)",
+  "B8c gemma-4-31b 0-100 (API)",
+  "ours zero-shot mapper"
+ ],
+ "notes": {
+  "B8 vlm_qwen3-vl-8b": "1000/1000 memes scored; missing scored 0",
+  "B8d gemma4-31b local (Ollama, no-think)": "1000/1000 memes scored locally; missing scored 0",
+  "B8c gemma-4-31b 0-100 (API)": "1000/1000 memes scored with the B8 prompt; missing scored 0",
+  "ours zero-shot mapper": "mapped concepts: zero_shot_concepts_mami_l14g_k200.json"
+ },
+ "bank": "mami_l14g_k200",
+ "prompts_file": "features/prompts/predicates_blind_union.json",
+ "generated": "2026-09-13 07:28"
+}

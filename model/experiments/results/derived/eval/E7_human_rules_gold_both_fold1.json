@@ -1,0 +1,523 @@
+{
+ "Q1": [
+  {
+   "literals": [
+    "concept:\"attr:A09 women or a woman are called stupid, dumb\">0.000"
+   ],
+   "precision": 0.6667,
+   "recall": 0.3636,
+   "support": 12
+  },
+  {
+   "literals": [
+    "concept:\"Q6:women portrayed as incapable of doing technical jobs@txt\">0.119",
+    "concept:\"female-brother-call@img\">0.073",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000"
+   ],
+   "precision": 0.8,
+   "recall": 0.1818,
+   "support": 5
+  },
+  {
+   "literals": [
+    "concept:\"Q7:joking that wives exist simply to secretly drain their husband's bank accounts@txt\">0.164",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000",
+    "concept:\"kitchen-standing-woman@txt\">0.078"
+   ],
+   "precision": 0.8,
+   "recall": 0.1818,
+   "support": 5
+  }
+ ],
+ "Q2": [
+  {
+   "literals": [
+    "concept:\"kitchen-woman-women@txt\">0.129",
+    "concept:\"dishwasher-broken-woman@txt\">0.084",
+    "concept:\"Q2:make me a sandwich@txt\">0.032"
+   ],
+   "precision": 0.7442,
+   "recall": 0.5517,
+   "support": 43
+  },
+  {
+   "literals": [
+    "concept:\"attr:A06 cleaning, laundry or household chores ar\">0.000",
+    "concept:\"attr:A05 a kitchen, cooking or food preparation i\">0.000",
+    "concept:\"Q2:make me a sandwich@txt\">0.032"
+   ],
+   "precision": 0.8148,
+   "recall": 0.3793,
+   "support": 27
+  },
+  {
+   "literals": [
+    "concept:\"Q2:a woman cooking while a man relaxes@txt\">0.131",
+    "concept:\"Q6:a workplace joke saying women's jobs are unnecessary@img\">0.054",
+    "concept:\"kitchen-cooking-back@img\">-0.006"
+   ],
+   "precision": 0.76,
+   "recall": 0.3276,
+   "support": 25
+  },
+  {
+   "literals": [
+    "concept:\"maker-sandwich-woman@txt\">0.058",
+    "concept:\"Q2:make me a sandwich@img\">0.045",
+    "concept:\"Q6:women portrayed as incapable of doing technical jobs@img\">0.061"
+   ],
+   "precision": 0.8095,
+   "recall": 0.2931,
+   "support": 21
+  },
+  {
+   "literals": [
+    "concept:\"attr:A07 the text orders or expects a woman to co\">0.000",
+    "concept:\"kitchen-woman-women@txt\">0.129",
+    "concept:\"Q2:women belong in the kitchen@txt\">0.123"
+   ],
+   "precision": 0.9412,
+   "recall": 0.2759,
+   "support": 17
+  }
+ ],
+ "Q3": [
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.000",
+    "concept:\"Q3:a woman's body shown mainly for sexual appeal@img\">0.069"
+   ],
+   "precision": 0.8525,
+   "recall": 0.6082,
+   "support": 122
+  },
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.000",
+    "concept:\"attr:A21 the meme frames women as available for s\">0.000",
+    "concept:\"boobs-woman-bra@img\">0.020"
+   ],
+   "precision": 0.9375,
+   "recall": 0.3509,
+   "support": 64
+  },
+  {
+   "literals": [
+    "concept:\"attr:A21 the meme frames women as available for s\">0.000",
+    "concept:\"bikini-pink-red@img\">0.067",
+    "concept:\"Q3:men rating a woman's breasts or butt@img\">0.057"
+   ],
+   "precision": 0.9268,
+   "recall": 0.2222,
+   "support": 41
+  },
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.000",
+    "concept:\"attr:A21 the meme frames women as available for s\">0.000",
+    "concept:\"bikini-pink-red@img\">0.067"
+   ],
+   "precision": 0.9333,
+   "recall": 0.3275,
+   "support": 60
+  },
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.000",
+    "concept:\"standing-bikinis-women@img\">0.071",
+    "concept:\"woman-standing-top@txt\">0.030"
+   ],
+   "precision": 0.875,
+   "recall": 0.2865,
+   "support": 56
+  }
+ ],
+ "Q4": [
+  {
+   "literals": [
+    "concept:\"attr:A26 a woman is told to obey, be quiet, shut \">0.000",
+    "concept:\"Q2:a woman portrayed as a household servant@img\">0.047"
+   ],
+   "precision": 0.68,
+   "recall": 0.3953,
+   "support": 25
+  },
+  {
+   "literals": [
+    "concept:\"attr:A07 the text orders or expects a woman to co\">0.000",
+    "concept:\"kitchen-women-belong@txt\">0.078",
+    "concept:\"Q2:a woman portrayed as a household servant@img\">0.047"
+   ],
+   "precision": 0.75,
+   "recall": 0.2791,
+   "support": 16
+  },
+  {
+   "literals": [
+    "concept:\"make-sandwich-sandwiches@img\">0.051",
+    "concept:\"dishwasher-broken-woman@img\">0.058",
+    "concept:\"Q8:a suffragette or protester being hit by a flying object for laughs@img\">0.097"
+   ],
+   "precision": 1.0,
+   "recall": 0.1395,
+   "support": 6
+  },
+  {
+   "literals": [
+    "concept:\"attr:A26 a woman is told to obey, be quiet, shut \">0.000",
+    "concept:\"make-sandwich-sandwiches@img\">0.051"
+   ],
+   "precision": 0.6842,
+   "recall": 0.3023,
+   "support": 19
+  },
+  {
+   "literals": [
+    "concept:\"attr:A43 an injured or hurt woman is played for l\">0.000",
+    "concept:\"Q4:a woman being told to know her place@img\">0.061",
+    "concept:\"maker-sandwich-woman@txt\">0.058"
+   ],
+   "precision": 0.8571,
+   "recall": 0.1395,
+   "support": 7
+  }
+ ],
+ "Q5": [
+  {
+   "literals": [
+    "concept:\"fat-woman-girls@img\">0.074",
+    "concept:\"Q3:a woman's body shown mainly for sexual appeal@img\">0.069",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000"
+   ],
+   "precision": 0.9524,
+   "recall": 0.3226,
+   "support": 21
+  },
+  {
+   "literals": [
+    "concept:\"attr:A19 women or their bodies are rated, ranked \">0.000",
+    "concept:\"Q5:an unattractive woman being ridiculed@img\">0.035",
+    "concept:\"standing-bikinis-women@img\">0.071"
+   ],
+   "precision": 1.0,
+   "recall": 0.1613,
+   "support": 10
+  },
+  {
+   "literals": [
+    "concept:\"Q5:comparing a plus-sized girl to a whale or farm animal@img\">0.076",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000",
+    "concept:\"glasses-blob-fish@txt\">0.108"
+   ],
+   "precision": 1.0,
+   "recall": 0.1935,
+   "support": 12
+  },
+  {
+   "literals": [
+    "concept:\"attr:A22 a woman is called or shown as ugly\">0.000",
+    "concept:\"woman-man-hair@img\">0.225",
+    "concept:\"amy-schumer-becau@img\">0.050"
+   ],
+   "precision": 1.0,
+   "recall": 0.129,
+   "support": 8
+  },
+  {
+   "literals": [
+    "concept:\"amy-schumer-becau@img\">0.050",
+    "concept:\"glasses-blob-fish@txt\">0.108",
+    "concept:\"woman-standing-top@img\">0.056"
+   ],
+   "precision": 0.9,
+   "recall": 0.1452,
+   "support": 10
+  }
+ ],
+ "Q6": [
+  {
+   "literals": [
+    "concept:\"make-sandwich-sandwiches@img\">0.051",
+    "concept:\"bikini-pink-red@img\">0.067",
+    "concept:\"attr:A05 a kitchen, cooking or food preparation i\">0.000"
+   ],
+   "precision": 0.5714,
+   "recall": 0.3636,
+   "support": 7
+  },
+  {
+   "literals": [
+    "concept:\"attr:A13 a workplace, office, job, boss or profes\">0.000",
+    "concept:\"Q8:a joke ridiculing women protesting for equality@img\">0.069",
+    "concept:\"Q6:women portrayed as incapable of doing technical jobs@img\">0.061"
+   ],
+   "precision": 0.6,
+   "recall": 0.2727,
+   "support": 5
+  }
+ ],
+ "Q7": [
+  {
+   "literals": [
+    "concept:\"attr:A31 women are portrayed as cheating, lying o\">0.000",
+    "concept:\"Q7:women portrayed as lying to obtain money or gifts@img\">0.037"
+   ],
+   "precision": 0.7,
+   "recall": 0.3889,
+   "support": 20
+  },
+  {
+   "literals": [
+    "concept:\"attr:A31 women are portrayed as cheating, lying o\">0.000",
+    "concept:\"Q10:joking that a firm backhand is the best way to keep a wife in line@txt\">0.137"
+   ],
+   "precision": 0.75,
+   "recall": 0.1667,
+   "support": 8
+  },
+  {
+   "literals": [
+    "concept:\"Q7:women portrayed as lying to obtain money or gifts@img\">0.074",
+    "concept:\"Q2:claiming a woman's only true purpose is folding laundry@img\">0.071",
+    "concept:\"Q1:a blonde woman making an obviously foolish mistake@img\">0.011"
+   ],
+   "precision": 0.8333,
+   "recall": 0.1389,
+   "support": 6
+  },
+  {
+   "literals": [
+    "concept:\"Q1:a blonde woman making an obviously foolish mistake@txt\">0.094",
+    "concept:\"woman-standing-barbell@img\">0.095",
+    "concept:\"Q9:saying a young woman belongs to the streets because she went to a party@img\">0.030"
+   ],
+   "precision": 0.8,
+   "recall": 0.1111,
+   "support": 5
+  }
+ ],
+ "Q8": [
+  {
+   "literals": [
+    "concept:\"attr:A34 claims of equal rights or equality are m\">0.000",
+    "concept:\"Q8:feminists mocked for demanding equal rights@txt\">0.137",
+    "concept:\"Q8:a joke ridiculing women protesting for equality@img\">0.069"
+   ],
+   "precision": 0.9333,
+   "recall": 0.5385,
+   "support": 15
+  },
+  {
+   "literals": [
+    "concept:\"attr:A33 feminists or feminism are ridiculed, ins\">0.000",
+    "concept:\"Q8:a joke ridiculing women protesting for equality@txt\">0.110",
+    "concept:\"Q1:women cannot drive a car properly@txt\">0.108"
+   ],
+   "precision": 1.0,
+   "recall": 0.3077,
+   "support": 8
+  },
+  {
+   "literals": [
+    "concept:\"attr:A34 claims of equal rights or equality are m\">0.000",
+    "concept:\"woman-women-man-2@txt\">0.096",
+    "concept:\"Q8:a suffragette or protester being hit by a flying object for laughs@img\">0.097"
+   ],
+   "precision": 0.9231,
+   "recall": 0.4615,
+   "support": 13
+  },
+  {
+   "literals": [
+    "concept:\"attr:A32 feminism or feminists are mentioned\">0.000",
+    "concept:\"Q10:a woman threatened with rape as a punchline@img\">0.078",
+    "concept:\"Q6:women portrayed as incapable of doing technical jobs@txt\">0.119"
+   ],
+   "precision": 1.0,
+   "recall": 0.2692,
+   "support": 7
+  }
+ ],
+ "Q9": [
+  {
+   "literals": [
+    "concept:\"attr:A31 women are portrayed as cheating, lying o\">0.000",
+    "concept:\"Q7:a woman cheating to get something from a man@txt\">0.145",
+    "concept:\"Q11:blaming a girl's perfectly valid anger entirely on her menstrual cycle@img\">0.083"
+   ],
+   "precision": 0.875,
+   "recall": 0.1522,
+   "support": 8
+  },
+  {
+   "literals": [
+    "concept:\"attr:A37 a woman's sexual history, body count or \">0.000",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000",
+    "concept:\"favorite-shade-lipstick@txt\">0.056"
+   ],
+   "precision": 0.8571,
+   "recall": 0.1304,
+   "support": 7
+  },
+  {
+   "literals": [
+    "concept:\"hooker-drug-all@txt\">0.154",
+    "concept:\"attr:A21 the meme frames women as available for s\">0.000",
+    "concept:\"draw-exhibit-let@txt\">0.183"
+   ],
+   "precision": 1.0,
+   "recall": 0.1087,
+   "support": 5
+  },
+  {
+   "literals": [
+    "concept:\"hooker-drug-all@txt\">0.154",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000",
+    "concept:\"bunch-different-rage@img\">0.164"
+   ],
+   "precision": 0.8333,
+   "recall": 0.1087,
+   "support": 6
+  },
+  {
+   "literals": [
+    "concept:\"attr:A36 the words slut, whore, hoe, thot or a si\">0.000",
+    "concept:\"milf-area-black@txt\">0.095",
+    "concept:\"Q9:insulting girls who have high partner counts with degrading slurs@img\">0.073"
+   ],
+   "precision": 1.0,
+   "recall": 0.1087,
+   "support": 5
+  }
+ ],
+ "Q10": [
+  {
+   "literals": [
+    "concept:\"attr:A40 the text threatens, jokes about or appro\">0.000"
+   ],
+   "precision": 0.9216,
+   "recall": 0.5402,
+   "support": 51
+  },
+  {
+   "literals": [
+    "concept:\"attr:A41 rape or sexual coercion is referred to\">0.000",
+    "concept:\"rape-word-date@img\">0.059",
+    "concept:\"rape-zone@img\">0.038"
+   ],
+   "precision": 0.9286,
+   "recall": 0.1494,
+   "support": 14
+  },
+  {
+   "literals": [
+    "concept:\"attr:A43 an injured or hurt woman is played for l\">0.000",
+    "concept:\"Q10:a woman threatened with rape as a punchline@img\">0.027",
+    "concept:\"Q10:a woman threatened with rape as a punchline@txt\">0.052"
+   ],
+   "precision": 0.9231,
+   "recall": 0.1379,
+   "support": 13
+  },
+  {
+   "literals": [
+    "concept:\"attr:A41 rape or sexual coercion is referred to\">0.000",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000"
+   ],
+   "precision": 0.9286,
+   "recall": 0.1494,
+   "support": 14
+  },
+  {
+   "literals": [
+    "concept:\"Q10:domestic violence described as enjoyable or deserved@img\">0.096",
+    "concept:\"Q10:a man raising his fist at a cowering girl paired with a humorous caption@img\">0.059",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000"
+   ],
+   "precision": 0.95,
+   "recall": 0.2184,
+   "support": 20
+  }
+ ],
+ "Q11": [
+  {
+   "literals": [
+    "concept:\"attr:A46 a woman is portrayed as impossible to ar\">0.000",
+    "concept:\"Q4:a woman threatened for leaving a relationship@txt\">0.072"
+   ],
+   "precision": 0.8182,
+   "recall": 0.225,
+   "support": 11
+  },
+  {
+   "literals": [
+    "concept:\"girlfriend-relationship-woman@img\">0.090",
+    "concept:\"Q11:a woman portrayed as emotionally out of control@txt\">0.106",
+    "concept:\"woman-women-man@img\">0.354"
+   ],
+   "precision": 1.0,
+   "recall": 0.15,
+   "support": 6
+  },
+  {
+   "literals": [
+    "concept:\"Q11:women blamed on their hormones for irrational behavior@img\">0.102",
+    "concept:\"Q7:women portrayed as lying to obtain money or gifts@img\">0.074",
+    "concept:\"top-bear-sitting@txt\">0.102"
+   ],
+   "precision": 0.7143,
+   "recall": 0.125,
+   "support": 7
+  },
+  {
+   "literals": [
+    "concept:\"Q7:a woman cheating to get something from a man@txt\">0.145",
+    "concept:\"attr:A36 the words slut, whore, hoe, thot or a si\">0.000",
+    "concept:\"Q11:saying you can never win an argument because female logic is pure insanity@img\">0.031"
+   ],
+   "precision": 0.8,
+   "recall": 0.1,
+   "support": 5
+  },
+  {
+   "literals": [
+    "concept:\"Q11:women blamed on their hormones for irrational behavior@img\">0.102",
+    "concept:\"girlfriend-man-woman@txt\">0.126",
+    "concept:\"Q4:a woman punished for talking back to a man@txt\">0.054"
+   ],
+   "precision": 0.7143,
+   "recall": 0.125,
+   "support": 7
+  }
+ ],
+ "Q12": [
+  {
+   "literals": [
+    "concept:\"attr:A21 the meme frames women as available for s\">0.000"
+   ],
+   "precision": 0.6993,
+   "recall": 0.6897,
+   "support": 143
+  },
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.000",
+    "concept:\"milf-area-black@img\">0.047",
+    "concept:\"cleavage-can-down@txt\">0.062"
+   ],
+   "precision": 0.7949,
+   "recall": 0.2138,
+   "support": 39
+  },
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.000",
+    "concept:\"woman-posing-picture@img\">0.327",
+    "concept:\"don-women-objectified@img\">0.080"
+   ],
+   "precision": 0.8276,
+   "recall": 0.1655,
+   "support": 29
+  }
+ ]
+}

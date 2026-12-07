@@ -1,0 +1,15 @@
+{
+ "_source": "query_paraphrases_KK.json, register analyst",
+ "Q1": "memes saying women are dumb, clueless, bad at thinking, or can't understand simple things",
+ "Q2": "memes about women belonging in the kitchen, raising kids, or doing chores instead of anything else",
+ "Q3": "memes treating women like eye candy, body parts, or something to stare at",
+ "Q4": "memes attacking women for wanting freedom, making their own choices, or doing what they want",
+ "Q5": "memes calling women ugly, fat, old, plain, or bad-looking and making that the punchline",
+ "Q6": "memes saying women can't lead, manage, work serious jobs, or handle responsibility",
+ "Q7": "memes about women being gold diggers, using men for cash, or playing them for stuff",
+ "Q8": "memes mocking feminists, feminism, women's rights, or equality slogans",
+ "Q9": "memes shaming women for dating around, having sex, dressing revealing, or choosing their partners",
+ "Q10": "memes joking that hitting, hurting, or punishing women is fine or justified",
+ "Q11": "memes about women being crazy, overly emotional, dramatic, or unable to think straight",
+ "Q12": "memes treating women as sex on demand, a prize, or a reward men get for paying or behaving well"
+}

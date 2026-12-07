@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Explanation study</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 0; background: #f6f6f8; color: #222; }
+  header { display:flex; gap:16px; align-items:center; padding:10px 18px; background:#fff; border-bottom:1px solid #ddd; }
+  .badge { padding:2px 8px; border-radius:10px; font-size:12px; background:#e3f2fd; color:#0d47a1; }
+  main { display:grid; grid-template-columns: 1fr 1fr; gap:18px; padding:18px; max-width:1300px; margin:0 auto; }
+  .card { background:#fff; border:1px solid #ddd; border-radius:10px; padding:16px; }
+  img { max-width:100%; max-height:70vh; display:block; margin:0 auto; border:1px solid #eee; }
+  .text { font-family: ui-monospace, monospace; font-size:13px; background:#fafafa; padding:8px; margin-top:8px; white-space:pre-wrap; }
+  h2 { font-size:17px; margin:0 0 6px; }
+  .clause { border-left:4px solid #7e57c2; background:#f3e5f5; padding:8px 12px; margin:8px 0; border-radius:6px; font-size:14px; }
+  .clause .w { color:#4a148c; font-size:12px; }
+  .q { margin:14px 0; padding:10px; border:1px solid #e0e0e0; border-radius:8px; }
+  .q label { margin-right:16px; }
+  .btn { padding:8px 14px; border:1px solid #bbb; border-radius:8px; background:#fff; cursor:pointer; }
+  .btn.primary { background:#1565c0; color:#fff; border-color:#1565c0; }
+  .btn:disabled { opacity:.5; cursor:default; }
+  .hint { color:#777; font-size:12px; }
+  .hidden { display:none !important; }
+  #start { max-width:600px; margin:40px auto; }
+</style></head><body>
+<header><strong>Explanation study</strong> <span id="judgeBadge" class="badge"></span> <span id="posText" class="hint"></span>
+  <span style="flex:1"></span><button class="btn" id="homeBtn">Change judge</button></header>
+<section id="start" class="card">
+  <p>Pick your id. Three yes/no questions per pair, about the explanation only. The relevance grade is never shown.</p>
+  <label>Judge <select id="judgeSel"><option>E1</option><option>E2</option></select></label>
+  <button class="btn primary" id="loadBtn">Start</button>
+  <p class="hint" id="progress"></p>
+</section>
+<main id="work" class="hidden">
+  <div class="card"><img id="img" alt="meme"><div class="text" id="text"></div><div class="hint" id="fn"></div></div>
+  <div class="card">
+    <h2 id="qText"></h2>
+    <div class="hint" id="qCard"></div>
+    <h3 style="font-size:15px;margin:14px 0 4px">The system's explanation for retrieving this meme</h3>
+    <div id="clauses"></div>
+    <div class="q"><b>1.</b> Does the explanation correctly identify the harmful concept the query names?<br>
+      <label><input type="radio" name="q1" value="yes"> yes</label><label><input type="radio" name="q1" value="no"> no</label></div>
+    <div class="q"><b>2.</b> Is the explanation supported by what is actually in the image and the text?<br>
+      <label><input type="radio" name="q2" value="yes"> yes</label><label><input type="radio" name="q2" value="no"> no</label></div>
+    <div class="q"><b>3.</b> Does the explanation say why this meme is relevant to this query?<br>
+      <label><input type="radio" name="q3" value="yes"> yes</label><label><input type="radio" name="q3" value="no"> no</label></div>
+    <div><label>Note <input type="text" id="note" placeholder="optional" style="width:70%"></label></div>
+    <p><button class="btn" id="prevBtn">&larr; previous</button> <button class="btn primary" id="submitBtn" disabled>Save and next &rarr;</button> <span class="hint" id="saved"></span></p>
+  </div>
+</main>
+<div id="doneBox" class="card hidden" style="max-width:600px;margin:40px auto">All pairs answered. Thank you.</div>
+<script>
+(function () {
+  const $ = s => document.querySelector(s);
+  const state = { judge: null, item: null, shown_at: null };
+  async function api(p, o) { const r = await fetch(p, o); return r.json(); }
+  function answers() { return ['q1','q2','q3'].map(n => { const e = document.querySelector(`input[name=${n}]:checked`); return e ? e.value : null; }); }
+  function check() { $('#submitBtn').disabled = answers().some(a => a === null); }
+  document.querySelectorAll('input[type=radio]').forEach(e => e.addEventListener('change', check));
+  async function load(pos) {
+    const d = await api(`/api/explain/item?judge=${state.judge}` + (pos === null ? '' : `&pos=${pos}`));
+    if (d.done) { $('#work').classList.add('hidden'); $('#doneBox').classList.remove('hidden'); return; }
+    state.item = d; state.shown_at = Date.now() / 1000;
+    $('#start').classList.add('hidden'); $('#doneBox').classList.add('hidden'); $('#work').classList.remove('hidden');
+    $('#img').src = d.image; $('#text').textContent = d.text; $('#fn').textContent = d.file_name;
+    $('#qText').textContent = d.query.id + ': ' + d.query.text; $('#qCard').textContent = d.query.card || '';
+    $('#clauses').innerHTML = d.clauses.map((c, i) => `<div class="clause"><span class="w">clause ${i + 1}, weight ${c.weight.toFixed(2)}</span><br>` + c.literals.map(l => '&bull; ' + l).join('<br>') + '</div>').join('') || '<div class="hint">no clause fired</div>';
+    document.querySelectorAll('input[type=radio]').forEach(e => e.checked = false); $('#note').value = '';
+    if (d.existing) { ['q1','q2','q3'].forEach((n, i) => { const v = d.existing[n]; if (v) document.querySelector(`input[name=${n}][value=${v}]`).checked = true; }); $('#note').value = d.existing.note || ''; }
+    $('#posText').textContent = `pair ${d.pos + 1} of ${d.total}`; $('#saved').textContent = ''; check();
+  }
+  async function submit() {
+    const d = state.item, a = answers(); if (a.some(x => x === null)) return;
+    const body = { judge: state.judge, query: d.query.id, file_name: d.file_name, order: d.order, q1: a[0], q2: a[1], q3: a[2], note: $('#note').value,
+                   shown_at: state.shown_at, submitted_at: Date.now() / 1000 };
+    const r = await api('/api/explain/submit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    if (r.ok) { $('#saved').textContent = 'saved'; load(null); } else { $('#saved').textContent = r.error || 'error'; }
+  }
+  $('#loadBtn').onclick = () => { state.judge = $('#judgeSel').value; $('#judgeBadge').textContent = state.judge; load(null); };
+  $('#homeBtn').onclick = () => { $('#work').classList.add('hidden'); $('#doneBox').classList.add('hidden'); $('#start').classList.remove('hidden'); };
+  $('#submitBtn').onclick = submit;
+  $('#prevBtn').onclick = () => { if (state.item && state.item.pos > 0) load(state.item.pos - 1); };
+  document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.keyCode === 13) && !$('#submitBtn').disabled && !$('#work').classList.contains('hidden') && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); submit(); } });
+})();
+</script></body></html>

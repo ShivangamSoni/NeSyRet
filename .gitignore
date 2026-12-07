@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# The MAMI, EXIST and WBMS distributions are obtained from their authors and are never committed.
+model/dataset/MAMI/*
+model/dataset/EXIST/*
+model/dataset/WBMS/*
+model/experiments/external/dataset/MAMI/*
+model/experiments/external/dataset/EXIST/*
+model/experiments/external/artifacts/*
+!**/.gitkeep
+
+# CLIP embeddings of the 10,000 MAMI training memes (123 MB): attached to the release, not kept in git.
+model/dataset/cache/clip_mami_train.npz
+model/experiments/features/clip-large-p14/mami_train.npz
+
+# Retrained artefacts and local outputs
+model/artifacts_retrained/
+model/results.json
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.blg
+*.synctex.gz

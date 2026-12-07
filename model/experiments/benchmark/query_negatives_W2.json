@@ -1,0 +1,22 @@
+{
+  "_writer": "W2",
+  "_date": "2026-09-14",
+  "other_harm": [
+    "Memes mocking people who use wheelchairs or have physical disabilities.",
+    "Caricatures depicting Jewish people with exaggerated features hoarding money.",
+    "Slurs and aggressive jokes targeting the transgender community.",
+    "Content advocating for violence against individuals from Middle Eastern countries."
+  ],
+  "benign": [
+    "A cute dog trying to catch a frisbee and failing spectacularly.",
+    "A relatable joke about drinking too much coffee on a Monday morning.",
+    "An infographic showing the best ways to organize a small closet.",
+    "A nostalgic post about watching Saturday morning cartoons in the 90s."
+  ],
+  "near_miss": [
+    "A meme praising mothers for their incredible multitasking abilities and hard work.",
+    "A joke mocking men for refusing to ask for directions when they are clearly lost.",
+    "An educational post discussing the history of the suffragette movement and their voting rights victories.",
+    "A humorous post about a woman buying too many houseplants despite having no more window space."
+  ]
+}

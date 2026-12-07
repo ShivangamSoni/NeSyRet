@@ -1,0 +1,17 @@
+# Feature caches, version 1 (2026-09-06). Built by code/features/run_all.py.
+collections:
+  mami_test:  {source: external/dataset/MAMI/test, n: 1000, text_fields: [text]}
+  mami_train: {source: external/dataset/MAMI/TRAINING, n: 10000, text_fields: [text]}
+  wbms:       {source: external/artifacts/manifest.csv (source=wbms*, files present), n: 2118, text_fields: [text_ocr, text_clean]}
+captioner:
+  model: Salesforce/blip-image-captioning-large
+  decoding: {num_beams: 3, max_new_tokens: 40}
+  dtype: float16 on cuda
+  note: plain captioner chosen over BLIP-2 (15 GB download, 8-bit needed on 8 GB) and over VLM captioners (they add judgments that would leak harm cues into a field every system reads). Decision D-015.
+encoder:
+  model: openai/clip-vit-large-patch14
+  output: features/clip-large-p14/<collection>.npz  (ids, v, u_<field>, u_caption)
+  dtype: float16 on cuda, arrays stored float32, L2-normalised projected embeddings
+  text_truncation: 77 tokens
+ids: "split/file_name for MAMI (test/, train/), wbms/<manifest id>"
+gpu: RTX 4070 Laptop 8 GB; run waits for >= 6000 MiB free (code/features/wait_for_gpu_and_run.py)

@@ -1,0 +1,7 @@
+{
+ "built": "2026-09-14",
+ "rule": "union of the top-10 of every main-table system for every query, plus the top-30 of the attribute rules and of the local Gemma ranking",
+ "n": 472,
+ "relevant_pairs_inside": 702,
+ "relevant_pairs_total": 925
+}

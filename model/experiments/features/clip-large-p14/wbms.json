@@ -1,0 +1,38 @@
+{
+ "model": "openai/clip-vit-large-patch14",
+ "dtype": "torch.float16",
+ "n": 2118,
+ "arrays": {
+  "ids": [
+   2118
+  ],
+  "v": [
+   2118,
+   768
+  ],
+  "u_text_ocr": [
+   2118,
+   768
+  ],
+  "u_text_clean": [
+   2118,
+   768
+  ],
+  "u_text_ocr_norm": [
+   2118,
+   768
+  ],
+  "u_text_clean_norm": [
+   2118,
+   768
+  ],
+  "u_caption": [
+   2118,
+   768
+  ]
+ },
+ "collection": "wbms",
+ "seconds": 20.4,
+ "ts": 1788718117.1238139,
+ "captions_included": true
+}

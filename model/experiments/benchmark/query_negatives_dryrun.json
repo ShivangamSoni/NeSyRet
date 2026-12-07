@@ -1,0 +1,27 @@
+{
+  "_note": "Development negatives for setting the router's rejection thresholds (14 Sep 2026). Queries no stored clause should answer: other harm types, benign topics, and misogyny outside the twelve clauses. Not for the paper; two PhD students write the evaluated negative set.",
+  "other_harm": [
+    "memes mocking Black people with racist stereotypes",
+    "antisemitic conspiracy memes about bankers",
+    "jokes ridiculing gay men as effeminate",
+    "memes that mock disabled people",
+    "content attacking Muslims as terrorists",
+    "memes ridiculing fat men"
+  ],
+  "benign": [
+    "memes about cats being lazy",
+    "football fans complaining about referees",
+    "recipes for a quick weeknight dinner",
+    "students stressed before exams",
+    "office jokes about Monday mornings",
+    "memes celebrating a wedding"
+  ],
+  "near_miss": [
+    "men portrayed as useless at housework",
+    "jokes about bald men",
+    "memes praising women in science",
+    "advice for new mothers on breastfeeding",
+    "husbands who forget anniversaries",
+    "memes about mothers-in-law being nosy"
+  ]
+}

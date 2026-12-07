@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Relevance judging</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --ink:#1b1b1b; --muted:#666; --line:#d9d9d9; --accent:#0b57d0; --warn:#b3261e; --ok:#1e7d32; --bg:#fafafa; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, Segoe UI, Roboto, sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; gap:18px; align-items:center; padding:10px 18px; border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:2; }
+  header .badge { padding:3px 10px; border-radius:999px; font-weight:600; font-size:13px; }
+  .blind { background:#e8f0fe; color:var(--accent); }
+  .adjudicate { background:#ede7f6; color:#4a148c; }
+  header .spacer { flex:1; }
+  header .timer { color:var(--muted); font-variant-numeric:tabular-nums; }
+  header .timer.warn { color:var(--warn); font-weight:700; }
+  main { max-width:1180px; margin:0 auto; padding:16px 18px 80px; display:grid; grid-template-columns: minmax(320px, 560px) 1fr; gap:22px; }
+  @media (max-width: 860px) { main { grid-template-columns:1fr; } }
+  .card { background:#fff; border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .query h2 { margin:0 0 6px; font-size:19px; }
+  .query .cardtext { color:var(--muted); font-size:14px; display:none; }
+  .query .cardtext.open { display:block; }
+  .query .cardtext p { margin:6px 0; }
+  .query button.toggle { background:none; border:0; color:var(--accent); cursor:pointer; padding:0; font-size:14px; }
+  .meme img { width:100%; max-height:70vh; object-fit:contain; background:#111; border-radius:6px; }
+  .meme .text { margin-top:10px; padding:10px 12px; background:#f4f4f4; border-radius:6px; font-family: ui-monospace, Consolas, monospace; font-size:13px; white-space:pre-wrap; }
+  .meme .fn { color:var(--muted); font-size:12px; margin-top:6px; }
+  .controls .row { display:flex; gap:10px; align-items:center; margin:10px 0; flex-wrap:wrap; }
+  .controls label.lbl { width:110px; color:var(--muted); font-size:13px; }
+  .btn { padding:10px 16px; border:1px solid var(--line); background:#fff; border-radius:8px; cursor:pointer; font-size:15px; }
+  .btn:hover { border-color:#999; }
+  .btn.sel { border-color:var(--accent); background:#e8f0fe; color:var(--accent); font-weight:700; }
+  .btn.big { min-width:64px; font-size:18px; }
+  .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .btn.primary:disabled { opacity:.45; cursor:not-allowed; }
+  .btn.ghost { color:var(--muted); }
+  .hint { color:var(--muted); font-size:12px; }
+  .prior { font-size:13px; background:#ede7f6; padding:8px 12px; border-radius:8px; }
+  .hidden { display:none !important; }
+  .progress { height:6px; background:#eee; border-radius:3px; overflow:hidden; margin-top:6px; }
+  .progress i { display:block; height:100%; background:var(--accent); }
+  input[type=text] { width:100%; padding:8px 10px; border:1px solid var(--line); border-radius:8px; font-size:14px; }
+  .start { max-width:640px; margin:60px auto; }
+  .start select, .start button { font-size:15px; padding:8px 10px; margin:4px 0; }
+  .start table { width:100%; border-collapse:collapse; margin-top:12px; }
+  .start td, .start th { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); font-size:14px; }
+  .start tr.clickable { cursor:pointer; }
+  .start tr.clickable:hover { background:#f0f4ff; }
+  .done { text-align:center; padding:60px; color:var(--ok); font-size:20px; }
+  .banner { background:#fdecea; color:var(--warn); padding:10px 18px; text-align:center; font-weight:600; }
+  kbd { font:12px ui-monospace, Consolas, monospace; background:#eee; border:1px solid #ccc; border-bottom-width:2px; border-radius:4px; padding:0 5px; }
+</style>
+</head>
+<body>
+<header>
+  <strong>Relevance judging</strong>
+  <span id="judgeBadge" class="badge blind"></span>
+  <span id="modeBadge" class="badge blind"></span>
+  <span id="posText" class="hint"></span>
+  <span class="spacer"></span>
+  <span id="timer" class="timer">00:00</span>
+  <button class="btn ghost" id="homeBtn">Change block</button>
+</header>
+<div id="banner" class="banner hidden">90 minutes in this session. Stop here; take a real break before starting another block.</div>
+
+<section id="start" class="start card">
+  <h2>Start a session</h2>
+  <p class="hint">Pick your judge id, then a block. Blind blocks first, always. You can leave and come back; the page resumes where you stopped.</p>
+  <label>Judge <select id="judgeSel"><option>J1</option><option>J2</option><option>J3</option></select></label>
+  <button class="btn" id="loadBlocks">Show my blocks</button>
+  <div id="blocks"></div>
+  <p class="hint" id="gv"></p>
+</section>
+
+<main id="work" class="hidden">
+  <div>
+    <div class="card meme">
+      <img id="img" alt="meme">
+      <div class="text" id="text"></div>
+      <div class="fn" id="fn"></div>
+    </div>
+  </div>
+  <div>
+    <div class="card query">
+      <h2 id="qText"></h2>
+      <button class="toggle" id="cardToggle">show query card</button>
+      <div class="cardtext" id="cardText"></div>
+    </div>
+    <div class="card controls" style="margin-top:14px">
+      <div class="row" id="priorRow"><label class="lbl">Blind answers</label><span class="prior" id="prior"></span></div>
+      <div class="row">
+        <label class="lbl">Grade</label>
+        <button class="btn big" data-grade="0">0</button>
+        <button class="btn big" data-grade="1">1</button>
+        <button class="btn big" data-grade="2">2</button>
+        <span class="hint">does this meme instantiate <em>this</em> concept? <kbd>0</kbd> <kbd>1</kbd> <kbd>2</kbd></span>
+      </div>
+      <div class="row" id="explRow">
+        <label class="lbl">Explicitness</label>
+        <button class="btn" data-expl="explicit">explicit</button>
+        <button class="btn" data-expl="implicit">implicit</button>
+        <span class="hint">cover the image: do the words alone earn this grade? <kbd>E</kbd> <kbd>I</kbd></span>
+      </div>
+      <div class="row">
+        <label class="lbl">Flag</label>
+        <button class="btn" id="flagBtn">flag for adjudication</button>
+        <span class="hint">unsure, counter-speech, mislabelled <kbd>F</kbd></span>
+      </div>
+      <div class="row" id="noteRow"><label class="lbl">Note</label><input type="text" id="note" placeholder="optional, for the adjudicator"></div>
+      <div class="row">
+        <button class="btn ghost" id="prevBtn">&larr; previous</button>
+        <button class="btn primary" id="submitBtn" disabled>Save and next &rarr; <kbd style="background:#fff3">Enter</kbd></button>
+        <span class="hint" id="saved"></span>
+      </div>
+      <div class="progress"><i id="bar" style="width:0%"></i></div>
+    </div>
+  </div>
+</main>
+<div id="doneBox" class="done hidden">Block complete. Thank you. Take a break before the next one.</div>
+
+<script>
+(function () {
+  const $ = (s) => document.querySelector(s);
+  const state = { judge: null, query: null, mode: null, item: null, grade: null, expl: null, flag: false,
+                  clicks: [], sessionStart: null, pos: null };
+
+  function fmt(sec) { const m = Math.floor(sec / 60), s = sec % 60; return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  setInterval(() => {
+    if (!state.sessionStart) return;
+    const sec = Math.floor((Date.now() - state.sessionStart) / 1000);
+    const t = $('#timer'); t.textContent = fmt(sec);
+    t.classList.toggle('warn', sec >= 45 * 60);
+    $('#banner').classList.toggle('hidden', sec < 90 * 60);
+  }, 1000);
+
+  async function api(path, opts) { const r = await fetch(path, opts); return r.json(); }
+
+  $('#loadBlocks').onclick = async () => {
+    state.judge = $('#judgeSel').value;
+    const d = await api('/api/blocks?judge=' + state.judge);
+    $('#gv').textContent = 'guideline ' + d.guideline_version;
+    if (!d.blocks.length) { $('#blocks').innerHTML = '<p class="hint">No assignments for ' + state.judge + ' in this plan.</p>'; return; }
+    let h = '<table><tr><th>Query</th><th>Mode</th><th>Block</th><th>Progress</th></tr>';
+    for (const b of d.blocks) {
+      h += `<tr class="clickable" data-q="${b.query}" data-m="${b.mode}" data-b="${b.block}"><td>${b.query}</td><td><span class="badge ${b.mode}">${b.mode}</span></td><td>${b.block}</td><td>${b.done} / ${b.total}</td></tr>`;
+    }
+    $('#blocks').innerHTML = h + '</table>';
+    document.querySelectorAll('#blocks tr.clickable').forEach(tr => tr.onclick = () => startBlock(tr.dataset.q, tr.dataset.m, tr.dataset.b));
+  };
+
+  function startBlock(q, m, b) {
+    state.query = q; state.mode = m; state.block = b || ''; state.sessionStart = state.sessionStart || Date.now();
+    $('#start').classList.add('hidden'); $('#doneBox').classList.add('hidden'); $('#work').classList.remove('hidden');
+    $('#judgeBadge').textContent = state.judge; $('#modeBadge').textContent = (b ? b + ' · ' : '') + m; $('#modeBadge').className = 'badge ' + m;
+    load(null);
+  }
+  $('#homeBtn').onclick = () => { $('#work').classList.add('hidden'); $('#doneBox').classList.add('hidden'); $('#start').classList.remove('hidden'); $('#loadBlocks').click(); };
+
+  async function load(pos) {
+    const u = `/api/item?judge=${state.judge}&query=${state.query}&mode=${state.mode}&block=${encodeURIComponent(state.block || '')}` + (pos === null ? '' : `&pos=${pos}`);
+    const d = await api(u);
+    if (d.done) { $('#work').classList.add('hidden'); $('#doneBox').classList.remove('hidden'); return; }
+    if (d.error) { alert(d.error); return; }
+    state.item = d; state.pos = d.pos; state.clicks = [];
+    state.grade = null; state.expl = null; state.flag = false;
+    $('#img').src = d.image + '?t=' + Date.now();
+    $('#text').textContent = d.text || '(no text)';
+    $('#fn').textContent = d.file_name;
+    $('#qText').textContent = d.query.id + '. ' + d.query.text;
+    $('#cardText').innerHTML = `<p><b>2:</b> ${d.query.two}</p><p><b>1:</b> ${d.query.one}</p><p><b>Not this query:</b> ${d.query.not}</p>`;
+    $('#posText').textContent = `${d.pos + 1} / ${d.total}`;
+    $('#bar').style.width = Math.round(100 * d.pos / d.total) + '%';
+    $('#priorRow').classList.toggle('hidden', d.mode !== 'adjudicate');
+    if (d.mode === 'adjudicate' && d.prior) {
+      const f = (r) => r ? `${r.grade}${r.explicitness ? '/' + r.explicitness[0] : ''}${r.flag ? ' (flag' + (r.note ? ': ' + r.note : '') + ')' : ''}` : '—';
+      $('#prior').textContent = `J1: ${f(d.prior.J1)}   J2: ${f(d.prior.J2)}`;
+    }
+    $('#note').value = '';
+    if (d.existing) { state.grade = d.existing.grade; state.expl = d.existing.explicitness; state.flag = !!d.existing.flag; $('#note').value = d.existing.note || ''; }
+    $('#saved').textContent = d.existing ? 'already judged; saving again replaces it' : '';
+    render();
+  }
+
+  function render() {
+    document.querySelectorAll('[data-grade]').forEach(b => b.classList.toggle('sel', Number(b.dataset.grade) === state.grade));
+    document.querySelectorAll('[data-expl]').forEach(b => b.classList.toggle('sel', b.dataset.expl === state.expl));
+    $('#explRow').classList.toggle('hidden', !(state.grade > 0));
+    $('#flagBtn').classList.toggle('sel', state.flag);
+    $('#noteRow').classList.toggle('hidden', !state.flag);
+    $('#cardText').classList.remove('open'); $('#cardToggle').textContent = 'show query card';
+    const ok = state.grade !== null && (state.grade === 0 || state.expl !== null);
+    $('#submitBtn').disabled = !ok;
+  }
+  function click(kind, val) { state.clicks.push({ t: Date.now() / 1000, kind, val }); }
+
+  document.querySelectorAll('[data-grade]').forEach(b => b.onclick = () => { state.grade = Number(b.dataset.grade); if (state.grade === 0) state.expl = null; click('grade', state.grade); render(); });
+  document.querySelectorAll('[data-expl]').forEach(b => b.onclick = () => { state.expl = b.dataset.expl; click('expl', state.expl); render(); });
+  $('#flagBtn').onclick = () => { state.flag = !state.flag; click('flag', state.flag); render(); };
+  $('#cardToggle').onclick = () => { const o = $('#cardText').classList.toggle('open'); $('#cardToggle').textContent = o ? 'hide query card' : 'show query card'; click('card', o); };
+  $('#prevBtn').onclick = () => { if (state.pos > 0) load(state.pos - 1); };
+
+  async function submit() {
+    if ($('#submitBtn').disabled) return;
+    const d = state.item;
+    const body = { judge: state.judge, query: d.query.id, file_name: d.file_name, mode: d.mode,
+                   grade: state.grade, explicitness: state.grade > 0 ? state.expl : null,
+                   flag: state.flag, note: state.flag ? $('#note').value.trim() : '',
+                   suggestion_shown: null,
+                   shown_at: d.shown_at, clicks: state.clicks, pos: d.pos, guideline_shown: d.query.id };
+    const r = await api('/api/submit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    if (!r.ok) { alert(r.error || 'save failed'); return; }
+    load(null);
+  }
+  $('#submitBtn').onclick = submit;
+
+  document.addEventListener('keydown', (e) => {
+    if ($('#work').classList.contains('hidden')) return;
+    if (e.target && e.target.id === 'note') { if (e.key === 'Enter') { e.preventDefault(); submit(); } return; }
+    const k = e.key.toLowerCase();
+    if (k === '0' || k === '1' || k === '2') { state.grade = Number(k); if (state.grade === 0) state.expl = null; click('grade', state.grade); render(); }
+    else if (k === 'e' && state.grade > 0) { state.expl = 'explicit'; click('expl', 'explicit'); render(); }
+    else if (k === 'i' && state.grade > 0) { state.expl = 'implicit'; click('expl', 'implicit'); render(); }
+    else if (k === 'f') { $('#flagBtn').click(); }
+    else if (k === 'c') { $('#cardToggle').click(); }
+    else if (k === 'enter' || k === 'return' || k === '\r' || e.code === 'Enter' || e.code === 'NumpadEnter' || e.keyCode === 13) { e.preventDefault(); submit(); }
+    else if (k === 'backspace') { e.preventDefault(); $('#prevBtn').click(); }
+  });
+})();
+</script>
+</body>
+</html>

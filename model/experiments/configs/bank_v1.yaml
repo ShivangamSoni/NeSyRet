@@ -1,0 +1,16 @@
+# Concept banks, version 1 (2026-09-06). Built by code/bank/build_bank.py.
+procedure: nesy/symbolic/concept_layer.build (nesy, unchanged)
+features: features/clip-large-p14/mami_train.npz  (v, u_text)
+encoder_for_phrases: openai/clip-vit-large-patch14  (config.CLIP_MODEL overridden before the first encode)
+calibration_rows: all 10,000 MAMI train memes; the test set never enters
+mining:
+  classes: [shaming, stereotype, objectification, violence, misogynous]
+  labels: MAMI sub-task A/B, multi-label, one-vs-rest via a set-like label object
+  phrases_per_class: 40   # cl.LEX_RICH
+  caption_clusters: 120   # cl.EX_RICH, min cluster 15
+  image_anchors: 80       # cl.N_IMG
+K: [30, 50, 80]           # candidate sizes of the first bank; the reported bank uses K=200
+seed: 42
+outputs:
+  banks: features/concept_bank/mami_l14_k<K>.{npz,json}, plus _phrases.json
+  frames: features/concepts/mami_l14_k<K>/{mami_test, mami_train, wbms_text_ocr, wbms_text_clean}.npz

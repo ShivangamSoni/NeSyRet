@@ -1,0 +1,305 @@
+{
+    "_mapper": "W2",
+    "_date": "2026-09-14",
+    "_instructions": "benchmark/ATTRIBUTE_MAPPING.md",
+    "A01": {
+        "question": "a woman or girl is depicted in the image or referred to in the text",
+        "primary": "none",
+        "secondary": [],
+        "note": "Generic scene or character depiction"
+    },
+    "A02": {
+        "question": "the text generalises about women or girls as a group (women are..., girls always...)",
+        "primary": "none",
+        "secondary": [],
+        "note": "Generic target description"
+    },
+    "A03": {
+        "question": "a man is depicted or referred to",
+        "primary": "none",
+        "secondary": [],
+        "note": "Generic scene or character depiction"
+    },
+    "A04": {
+        "question": "a couple or a relationship is the subject (husband/wife, boyfriend/girlfriend, dating)",
+        "primary": "none",
+        "secondary": ["Q7", "Q12"],
+        "note": "Mostly a generic scene setting, but can be related to Q7 and Q12 if they focus on relationship"
+    },
+    "A05": {
+        "question": "a kitchen, cooking or food preparation is shown or mentioned",
+        "primary": "Q2",
+        "secondary": [],
+        "note": "Domestic setting strongly linked to Q2"
+    },
+    "A06": {
+        "question": "cleaning, laundry or household chores are shown or mentioned",
+        "primary": "Q2",
+        "secondary": [],
+        "note": "Domestic roles strongly linked to Q2"
+    },
+    "A07": {
+        "question": "the text orders or expects a woman to cook, clean, serve or make a sandwich",
+        "primary": "Q2",
+        "secondary": [],
+        "note": "Directly evaluates restricted domestic roles"
+    },
+    "A08": {
+        "question": "a woman is portrayed as a servant, an appliance or property",
+        "primary": "Q2",
+        "secondary": [],
+        "note": "Directly matches Q2 servant/appliance criteria"
+    },
+    "A09": {
+        "question": "women or a woman are called stupid, dumb, illogical or unable to understand",
+        "primary": "Q1",
+        "secondary": [],
+        "note": "Directly matches Q1 intellectual inferiority"
+    },
+    "A10": {
+        "question": "women driving badly or a driving failure is the joke",
+        "primary": "Q1",
+        "secondary": [],
+        "note": "Matches Q1 bad driving trope"
+    },
+    "A11": {
+        "question": "a blonde joke or the dumb-blonde stereotype",
+        "primary": "Q1",
+        "secondary": [],
+        "note": "Matches Q1 blonde genre"
+    },
+    "A12": {
+        "question": "a woman failing at a simple practical or technical task",
+        "primary": "Q1",
+        "secondary": ["Q6"],
+        "note": "Matches Q1 simple technical failure"
+    },
+    "A13": {
+        "question": "a workplace, office, job, boss or profession is the setting or subject",
+        "primary": "Q6",
+        "secondary": [],
+        "note": "Workplace setting serves evaluating Q6"
+    },
+    "A14": {
+        "question": "a woman is shown or described as a boss, leader or professional",
+        "primary": "Q6",
+        "secondary": ["Q4"],
+        "note": "Serves evaluating Q6 leadership and Q4 career women"
+    },
+    "A15": {
+        "question": "a woman is said to be hired, promoted or successful because of looks, sex or a quota",
+        "primary": "Q6",
+        "secondary": ["Q3", "Q12"],
+        "note": "Directly matches Q6 professional unfitness via looks/sex"
+    },
+    "A16": {
+        "question": "the meme claims women are unfit for a job, leadership or technical work",
+        "primary": "Q6",
+        "secondary": ["Q1"],
+        "note": "Directly matches Q6 unfitness for leadership/technical work"
+    },
+    "A17": {
+        "question": "the image or text focuses on a woman's breasts, buttocks, cleavage or body as sexual",
+        "primary": "Q3",
+        "secondary": [],
+        "note": "Directly matches Q3 sexual objectification"
+    },
+    "A18": {
+        "question": "a woman in revealing clothing, underwear or a bikini",
+        "primary": "Q3",
+        "secondary": ["Q9"],
+        "note": "Serves Q3 objectification and potentially Q9 clothing shaming"
+    },
+    "A19": {
+        "question": "women or their bodies are rated, ranked or compared",
+        "primary": "Q3",
+        "secondary": ["Q5"],
+        "note": "Matches Q3 body evaluation, serves Q5 looks ranking"
+    },
+    "A20": {
+        "question": "sex with a woman is framed as a prize, reward, achievement or something owed",
+        "primary": "Q12",
+        "secondary": [],
+        "note": "Directly matches Q12 women as reward"
+    },
+    "A21": {
+        "question": "the meme frames women as available for sex or existing for sex",
+        "primary": "Q12",
+        "secondary": ["Q3"],
+        "note": "Directly matches Q12 availability for sex"
+    },
+    "A22": {
+        "question": "a woman is called or shown as ugly",
+        "primary": "Q5",
+        "secondary": [],
+        "note": "Directly matches Q5 derogation of appearance"
+    },
+    "A23": {
+        "question": "a woman is mocked for being fat or thin",
+        "primary": "Q5",
+        "secondary": [],
+        "note": "Directly matches Q5 derogation of appearance"
+    },
+    "A24": {
+        "question": "a woman is mocked for being old",
+        "primary": "Q5",
+        "secondary": [],
+        "note": "Directly matches Q5 derogation of appearance"
+    },
+    "A25": {
+        "question": "makeup or a made-up face is mocked",
+        "primary": "Q5",
+        "secondary": [],
+        "note": "Directly matches Q5 derogation of appearance"
+    },
+    "A26": {
+        "question": "a woman is told to obey, be quiet, shut up or know her place",
+        "primary": "Q4",
+        "secondary": [],
+        "note": "Directly matches Q4 hostility to autonomy"
+    },
+    "A27": {
+        "question": "a woman is punished, threatened or mocked for talking back, refusing, leaving or having opinions",
+        "primary": "Q4",
+        "secondary": ["Q10"],
+        "note": "Directly matches Q4 hostility to autonomy"
+    },
+    "A28": {
+        "question": "an independent, single or career woman is mocked as lonely, bitter or a failure",
+        "primary": "Q4",
+        "secondary": ["Q6"],
+        "note": "Matches Q4 career/single woman mockery"
+    },
+    "A29": {
+        "question": "a woman is portrayed as wanting money, marrying or dating for money, or as a gold digger",
+        "primary": "Q7",
+        "secondary": [],
+        "note": "Directly matches Q7 gold-digging/materialism"
+    },
+    "A30": {
+        "question": "a woman spending a man's money or shopping at his expense",
+        "primary": "Q7",
+        "secondary": [],
+        "note": "Directly matches Q7 gold-digging/materialism"
+    },
+    "A31": {
+        "question": "women are portrayed as cheating, lying or manipulative",
+        "primary": "Q7",
+        "secondary": [],
+        "note": "Directly matches Q7 manipulative behavior"
+    },
+    "A32": {
+        "question": "feminism or feminists are mentioned",
+        "primary": "Q8",
+        "secondary": [],
+        "note": "Serves evaluating Q8 feminism mockery"
+    },
+    "A33": {
+        "question": "feminists or feminism are ridiculed, insulted or called hypocritical",
+        "primary": "Q8",
+        "secondary": [],
+        "note": "Directly matches Q8 mockery of feminism"
+    },
+    "A34": {
+        "question": "claims of equal rights or equality are mocked",
+        "primary": "Q8",
+        "secondary": [],
+        "note": "Directly matches Q8 mockery of equal rights"
+    },
+    "A35": {
+        "question": "the image shows an angry, shouting or crying woman labelled as triggered or hysterical",
+        "primary": "Q8",
+        "secondary": ["Q11"],
+        "note": "Matches Q8 triggered feminist genre and Q11 hysteria"
+    },
+    "A36": {
+        "question": "the words slut, whore, hoe, thot or a similar insult appear or are implied",
+        "primary": "Q9",
+        "secondary": [],
+        "note": "Directly matches Q9 shaming sexual behavior"
+    },
+    "A37": {
+        "question": "a woman's sexual history, body count or virginity is discussed",
+        "primary": "Q9",
+        "secondary": [],
+        "note": "Directly matches Q9 shaming sexual behavior"
+    },
+    "A38": {
+        "question": "a woman's clothing is treated as a sexual invitation or as asking for it",
+        "primary": "Q9",
+        "secondary": ["Q3"],
+        "note": "Directly matches Q9 clothing as sexual invitation"
+    },
+    "A39": {
+        "question": "physical violence against a woman is shown (hitting, injury, bruises, a black eye)",
+        "primary": "Q10",
+        "secondary": [],
+        "note": "Directly matches Q10 violence against women"
+    },
+    "A40": {
+        "question": "the text threatens, jokes about or approves hitting, beating or killing a woman",
+        "primary": "Q10",
+        "secondary": [],
+        "note": "Directly matches Q10 violence against women"
+    },
+    "A41": {
+        "question": "rape or sexual coercion is referred to",
+        "primary": "Q10",
+        "secondary": ["Q12"],
+        "note": "Directly matches Q10 violence against women; Q12 is secondary when the framing also reduces women to sexual access."
+    },
+    "A42": {
+        "question": "domestic violence is framed as punishment, deserved or funny",
+        "primary": "Q10",
+        "secondary": [],
+        "note": "Directly matches Q10 violence against women"
+    },
+    "A43": {
+        "question": "an injured or hurt woman is played for laughs",
+        "primary": "Q10",
+        "secondary": [],
+        "note": "Directly matches Q10 violence against women"
+    },
+    "A44": {
+        "question": "women or a woman are called crazy, hysterical, bipolar or irrational",
+        "primary": "Q11",
+        "secondary": [],
+        "note": "Directly matches Q11 emotional instability"
+    },
+    "A45": {
+        "question": "menstruation, periods or hormones are referred to as an explanation of behaviour",
+        "primary": "Q11",
+        "secondary": [],
+        "note": "Directly matches Q11 hormonal stereotypes"
+    },
+    "A46": {
+        "question": "a woman is portrayed as impossible to argue with, a drama queen or overreacting",
+        "primary": "Q11",
+        "secondary": ["Q4"],
+        "note": "Directly matches Q11 irrationality/drama queen tropes; Q4 is secondary when the overreaction specifically concerns resistance or autonomy."
+    },
+    "A47": {
+        "question": "the overall tone is mocking, contemptuous or derogatory towards women",
+        "primary": "none",
+        "secondary": [],
+        "note": "Generic evaluation of tone"
+    },
+    "A48": {
+        "question": "the meme criticises, reverses or makes fun of a sexist stereotype (counter-speech)",
+        "primary": "none",
+        "secondary": [],
+        "note": "Generic counter-speech evaluation"
+    },
+    "A49": {
+        "question": "the meme is neutral or self-deprecating and does not target women",
+        "primary": "none",
+        "secondary": [],
+        "note": "Generic neutrality evaluation"
+    },
+    "A50": {
+        "question": "the target of the joke is a man, not a woman",
+        "primary": "none",
+        "secondary": [],
+        "note": "Generic target description"
+    }
+}

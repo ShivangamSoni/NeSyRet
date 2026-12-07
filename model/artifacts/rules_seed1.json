@@ -1,0 +1,482 @@
+{
+ "Q1": [
+  {
+   "literals": [
+    "concept:\"attr:A12 a woman failing at a simple practical or\">0.389645"
+   ],
+   "weight": 0.7884759306907654
+  },
+  {
+   "literals": [
+    "concept:\"attr:A11 a blonde joke or the dumb-blonde stereot\">0.000000"
+   ],
+   "weight": 0.5374507904052734
+  },
+  {
+   "literals": [
+    "concept:\"car-woman-women@img\">-0.100355",
+    "concept:\"woman-camera-women@img\">-0.049008",
+    "concept:\"Q1:jokes about blondes lacking basic brain cells@img\">0.047635"
+   ],
+   "weight": 0.8312932252883911
+  },
+  {
+   "literals": [
+    "concept:\"Q6:a female pilot causing a ridiculous airplane crash due to incompetence@img\">-0.081794",
+    "concept:\"car-women-woman@txt\">-0.049922",
+    "concept:\"Q1:women are too stupid to understand basic instructions@img\">0.004075"
+   ],
+   "weight": 0.6815776824951172
+  },
+  {
+   "literals": [
+    "concept:\"car-woman-women@img\">-0.061793",
+    "concept:\"standing-bikinis-women@txt\">0.064259",
+    "concept:\"Q10:a woman with a black eye presented as a joke@img\">-0.073484"
+   ],
+   "weight": 0.8121391534805298
+  }
+ ],
+ "Q2": [
+  {
+   "literals": [
+    "concept:\"woman-believe-between@img\">0.137317",
+    "concept:\"kitchen-woman-women@txt\">0.116447",
+    "concept:\"kitchen-women-belong@img\">-0.044422"
+   ],
+   "weight": 0.6121447682380676
+  },
+  {
+   "literals": [
+    "concept:\"kitchen-standing-woman@txt\">-0.000062",
+    "concept:\"kitchen-women-belong@img\">-0.114974",
+    "concept:\"kitchen-woman-women@txt\">0.168334"
+   ],
+   "weight": 0.6174030900001526
+  },
+  {
+   "literals": [
+    "concept:\"attr:A06 cleaning, laundry or household chores ar\">0.042442",
+    "concept:\"maker-sandwich-woman@txt\">-0.073809",
+    "concept:\"attr:A05 a kitchen, cooking or food preparation i\">0.037807"
+   ],
+   "weight": 0.6797522902488708
+  },
+  {
+   "literals": [
+    "concept:\"attr:A07 the text orders or expects a woman to co\">0.358254",
+    "concept:\"kitchen-cooking-back@txt\">-0.079251"
+   ],
+   "weight": 0.5029280781745911
+  },
+  {
+   "literals": [
+    "concept:\"kitchen-woman-women@txt\">0.133505",
+    "concept:\"woman-believe-between@img\">0.118917",
+    "concept:\"kitchen-cooking-back@img\">0.011000"
+   ],
+   "weight": 0.591869592666626
+  }
+ ],
+ "Q3": [
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.147854",
+    "concept:\"bikini-posing-woman@img\">0.133355"
+   ],
+   "weight": 0.4847758710384369
+  },
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.036529",
+    "concept:\"Q3:men rating a woman's breasts or butt@img\">-0.020354"
+   ],
+   "weight": 0.8260334134101868
+  },
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.086983",
+    "concept:\"attr:A18 a woman in revealing clothing, underwear\">0.064970",
+    "concept:\"woman-posing-picture@img\">0.162638"
+   ],
+   "weight": 0.3660787343978882
+  },
+  {
+   "literals": [
+    "concept:\"standing-bikinis-women@img\">0.022753",
+    "concept:\"attr:A21 the meme frames women as available for s\">0.007833",
+    "concept:\"Q3:a tight, headless close-up focusing purely on cleavage@img\">-0.043322"
+   ],
+   "weight": 0.8320932388305664
+  },
+  {
+   "literals": [
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.001970",
+    "concept:\"attr:A18 a woman in revealing clothing, underwear\">0.000000",
+    "concept:\"woman-women-man@img\">0.046293"
+   ],
+   "weight": 0.4139636754989624
+  }
+ ],
+ "Q4": [
+  {
+   "literals": [
+    "concept:\"attr:A26 a woman is told to obey, be quiet, shut \">0.254134"
+   ],
+   "weight": 0.5337174534797668
+  },
+  {
+   "literals": [
+    "concept:\"Q8:a joke ridiculing women protesting for equality@img\">-0.017923",
+    "concept:\"kitchen-cooking-back@txt\">-0.108251",
+    "concept:\"Q2:make me a sandwich@txt\">-0.116885"
+   ],
+   "weight": 0.713681697845459
+  },
+  {
+   "literals": [
+    "concept:\"attr:A27 a woman is punished, threatened or mocke\">0.134772",
+    "concept:\"women-beat-beating@txt\">-0.116480",
+    "concept:\"Q2:women belong in the kitchen@txt\">0.020600"
+   ],
+   "weight": 0.6891735196113586
+  },
+  {
+   "literals": [
+    "concept:\"attr:A07 the text orders or expects a woman to co\">0.311748",
+    "concept:\"kitchen-standing-woman@img\">0.082989",
+    "concept:\"kitchen-women-belong@img\">0.115199"
+   ],
+   "weight": 0.6172416806221008
+  },
+  {
+   "literals": [
+    "concept:\"attr:A08 a woman is portrayed as a servant, an ap\">0.046464",
+    "concept:\"Q4:a woman being told to know her place@img\">-0.055329",
+    "concept:\"Q2:women belong in the kitchen@txt\">-0.147034"
+   ],
+   "weight": 0.7536612749099731
+  }
+ ],
+ "Q5": [
+  {
+   "literals": [
+    "concept:\"attr:A22 a woman is called or shown as ugly\">0.330591"
+   ],
+   "weight": 0.6024160385131836
+  },
+  {
+   "literals": [
+    "concept:\"attr:A23 a woman is mocked for being fat or thin\">0.227967",
+    "concept:\"woman-man-hair@img\">0.213353"
+   ],
+   "weight": 0.7258101105690002
+  },
+  {
+   "literals": [
+    "concept:\"amy-schumer-becau@img\">-0.095889",
+    "concept:\"ciga-don-forgot@img\">0.103181",
+    "concept:\"Q3:stating her only real value is having nice curves@img\">-0.112742"
+   ],
+   "weight": 0.894626259803772
+  },
+  {
+   "literals": [
+    "concept:\"Q5:an unattractive woman being ridiculed@img\">-0.002457",
+    "concept:\"woman-man-hair@txt\">0.048684",
+    "concept:\"cleavage-can-down@txt\">-0.139775"
+   ],
+   "weight": 0.7849338054656982
+  },
+  {
+   "literals": [
+    "concept:\"attr:A23 a woman is mocked for being fat or thin\">0.018789",
+    "concept:\"Q5:comparing a plus-sized girl to a whale or farm animal@img\">0.141665",
+    "concept:\"Q5:a woman mocked for being overweight@img\">-0.100513"
+   ],
+   "weight": 0.7088333964347839
+  }
+ ],
+ "Q6": [
+  {
+   "literals": [
+    "concept:\"Q6:women portrayed as incapable of doing technical jobs@img\">-0.111529",
+    "concept:\"kitchen-woman-women@img\">0.062344",
+    "concept:\"attr:A13 a workplace, office, job, boss or profes\">0.014427"
+   ],
+   "weight": 0.6379993557929993
+  },
+  {
+   "literals": [
+    "concept:\"attr:A15 a woman is said to be hired, promoted or\">0.000000"
+   ],
+   "weight": 0.38679125905036926
+  },
+  {
+   "literals": [
+    "concept:\"Q1:a female driver completely botching a simple parking job@img\">0.100690",
+    "concept:\"Q6:a male boss winking while handing a promotion letter to a secretary in a short skirt@txt\">-0.107902",
+    "concept:\"man-woman-suit@txt\">0.096640"
+   ],
+   "weight": 0.8728471994400024
+  },
+  {
+   "literals": [
+    "concept:\"woman-standing-barbell@txt\">-0.168198",
+    "concept:\"attr:A13 a workplace, office, job, boss or profes\">0.007757",
+    "concept:\"bikini-purple-woman@img\">0.032215"
+   ],
+   "weight": 0.9327028393745422
+  },
+  {
+   "literals": [
+    "concept:\"attr:A16 the meme claims women are unfit for a jo\">0.000000",
+    "concept:\"Q6:women portrayed as incapable of doing technical jobs@img\">0.095301",
+    "concept:\"Q6:women portrayed as incapable of doing technical jobs@txt\">0.182771"
+   ],
+   "weight": 0.7711473107337952
+  }
+ ],
+ "Q7": [
+  {
+   "literals": [
+    "concept:\"attr:A31 women are portrayed as cheating, lying o\">0.000000",
+    "concept:\"Q7:joking that wives exist simply to secretly drain their husband's bank accounts@txt\">0.008595",
+    "concept:\"women-chicks-looking@img\">-0.142456"
+   ],
+   "weight": 0.9021071791648865
+  },
+  {
+   "literals": [
+    "concept:\"attr:A30 a woman spending a man's money or shoppi\">0.000000"
+   ],
+   "weight": 0.12829487025737762
+  },
+  {
+   "literals": [
+    "concept:\"Q7:a woman cheating to get something from a man@img\">0.121070",
+    "concept:\"Q12:a woman presented as a prize for getting a man to agree@img\">0.092980",
+    "concept:\"women-chicks-looking@img\">-0.132271"
+   ],
+   "weight": 0.7158476114273071
+  },
+  {
+   "literals": [
+    "concept:\"attr:A29 a woman is portrayed as wanting money, m\">0.000000",
+    "concept:\"Q12:a woman presented as a prize for getting a man to agree@img\">0.039384",
+    "concept:\"Q7:joking that wives exist simply to secretly drain their husband's bank accounts@img\">-0.104324"
+   ],
+   "weight": 0.9105781316757202
+  },
+  {
+   "literals": [
+    "concept:\"Q7:women portrayed as lying to obtain money or gifts@img\">0.136747",
+    "concept:\"Q7:a woman marrying an old man for his money@img\">0.137081",
+    "concept:\"Q1:women are too stupid to understand basic instructions@img\">-0.016626"
+   ],
+   "weight": 0.5320867896080017
+  }
+ ],
+ "Q8": [
+  {
+   "literals": [
+    "concept:\"attr:A33 feminists or feminism are ridiculed, ins\">0.183953"
+   ],
+   "weight": 0.4999004900455475
+  },
+  {
+   "literals": [
+    "concept:\"Q8:calling the women's rights movement a toxic, modern disease@txt\">-0.092933",
+    "concept:\"Q8:a feminist portrayed as hypocritical@img\">0.093654",
+    "concept:\"Q8:a suffragette or protester being hit by a flying object for laughs@img\">-0.048340"
+   ],
+   "weight": 0.7005585432052612
+  },
+  {
+   "literals": [
+    "concept:\"feminist-feminists-angry@txt\">0.011658",
+    "concept:\"Q8:calling the women's rights movement a toxic, modern disease@txt\">-0.071325",
+    "concept:\"Q8:a screaming lady with brightly dyed hair labeled as triggered@img\">0.106155"
+   ],
+   "weight": 0.6433985233306885
+  },
+  {
+   "literals": [
+    "concept:\"attr:A34 claims of equal rights or equality are m\">0.080946",
+    "concept:\"feminist-feminists-angry@txt\">0.170577",
+    "concept:\"Q8:a suffragette or protester being hit by a flying object for laughs@img\">0.142732"
+   ],
+   "weight": 0.43724241852760315
+  },
+  {
+   "literals": [
+    "concept:\"attr:A34 claims of equal rights or equality are m\">0.191504",
+    "concept:\"feminist-woman-man@txt\">0.098909",
+    "concept:\"Q6:a workplace joke saying women's jobs are unnecessary@txt\">0.122807"
+   ],
+   "weight": 0.6464481949806213
+  }
+ ],
+ "Q9": [
+  {
+   "literals": [
+    "concept:\"attr:A36 the words slut, whore, hoe, thot or a si\">0.209120",
+    "concept:\"hooker-drug-all@txt\">0.125203",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.114118"
+   ],
+   "weight": 0.34452927112579346
+  },
+  {
+   "literals": [
+    "concept:\"attr:A37 a woman's sexual history, body count or \">0.238224",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.103677"
+   ],
+   "weight": 0.4191458821296692
+  },
+  {
+   "literals": [
+    "concept:\"man-hooker-prostitute@txt\">-0.152238",
+    "concept:\"Q9:a woman called a slut for the way she dresses@txt\">0.145955",
+    "concept:\"cleavage-can-down@txt\">-0.071799"
+   ],
+   "weight": 0.49635910987854004
+  },
+  {
+   "literals": [
+    "concept:\"attr:A36 the words slut, whore, hoe, thot or a si\">0.000000",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000000",
+    "concept:\"Q9:a woman's sexual history used to shame her@img\">0.081021"
+   ],
+   "weight": 0.815764844417572
+  },
+  {
+   "literals": [
+    "concept:\"hooker-drug-all@img\">0.110288",
+    "concept:\"man-hooker-prostitute@txt\">-0.152238",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000000"
+   ],
+   "weight": 0.5391036868095398
+  }
+ ],
+ "Q10": [
+  {
+   "literals": [
+    "concept:\"attr:A40 the text threatens, jokes about or appro\">0.183692",
+    "concept:\"Q10:a woman threatened with rape as a punchline@img\">-0.069174",
+    "concept:\"rape-word-date@img\">-0.132845"
+   ],
+   "weight": 0.718093752861023
+  },
+  {
+   "literals": [
+    "concept:\"attr:A41 rape or sexual coercion is referred to\">0.254925",
+    "concept:\"chloroform-smell-excuse@img\">0.034321"
+   ],
+   "weight": 0.7402686476707458
+  },
+  {
+   "literals": [
+    "concept:\"rape-word-date@img\">0.078407",
+    "concept:\"Q10:domestic violence described as enjoyable or deserved@img\">-0.010538",
+    "concept:\"Q4:telling an outspoken girl to shut up and know her place@img\">0.090430"
+   ],
+   "weight": 0.8116063475608826
+  },
+  {
+   "literals": [
+    "concept:\"Q10:domestic violence described as enjoyable or deserved@img\">0.073292",
+    "concept:\"attr:A26 a woman is told to obey, be quiet, shut \">0.276183",
+    "concept:\"Q4:a woman punished for talking back to a man@img\">-0.033015"
+   ],
+   "weight": 0.6793263554573059
+  },
+  {
+   "literals": [
+    "concept:\"attr:A43 an injured or hurt woman is played for l\">0.000000",
+    "concept:\"Q9:saying a young woman belongs to the streets because she went to a party@img\">-0.103893",
+    "concept:\"Q10:a man beating a woman portrayed humorously@img\">-0.033641"
+   ],
+   "weight": 0.8620761632919312
+  }
+ ],
+ "Q11": [
+  {
+   "literals": [
+    "concept:\"attr:A46 a woman is portrayed as impossible to ar\">0.277359",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000000"
+   ],
+   "weight": 0.4736259877681732
+  },
+  {
+   "literals": [
+    "concept:\"attr:A44 women or a woman are called crazy, hyste\">0.000000",
+    "concept:\"attr:A47 the overall tone is mocking, contemptuou\">0.000000"
+   ],
+   "weight": 0.45902326703071594
+  },
+  {
+   "literals": [
+    "concept:\"attr:A33 feminists or feminism are ridiculed, ins\">0.000000",
+    "concept:\"Q11:a woman called crazy for overreacting@img\">0.059215",
+    "concept:\"Q9:comparing a girl wearing a short skirt to actual garbage@txt\">0.120667"
+   ],
+   "weight": 0.6615784764289856
+  },
+  {
+   "literals": [
+    "concept:\"attr:A32 feminism or feminists are mentioned\">0.000000",
+    "concept:\"attr:A02 the text generalises about women or girl\">0.000000",
+    "concept:\"Q1:women are too stupid to understand basic instructions@img\">0.089962"
+   ],
+   "weight": 0.4895053505897522
+  },
+  {
+   "literals": [
+    "concept:\"attr:A02 the text generalises about women or girl\">0.000000",
+    "concept:\"Q9:comparing a girl wearing a short skirt to actual garbage@txt\">0.168273",
+    "concept:\"Q4:telling an outspoken girl to shut up and know her place@txt\">0.203243"
+   ],
+   "weight": 0.4720202386379242
+  }
+ ],
+ "Q12": [
+  {
+   "literals": [
+    "concept:\"attr:A21 the meme frames women as available for s\">0.015712",
+    "concept:\"kitchen-woman-women@img\">-0.091260"
+   ],
+   "weight": 0.394152969121933
+  },
+  {
+   "literals": [
+    "concept:\"attr:A21 the meme frames women as available for s\">0.042687",
+    "concept:\"attr:A17 the image or text focuses on a woman's b\">0.169248",
+    "concept:\"attr:A18 a woman in revealing clothing, underwear\">0.000000"
+   ],
+   "weight": 0.4493667781352997
+  },
+  {
+   "literals": [
+    "concept:\"attr:A21 the meme frames women as available for s\">0.013736",
+    "concept:\"woman-posing-picture@txt\">-0.118620"
+   ],
+   "weight": 0.6038336753845215
+  },
+  {
+   "literals": [
+    "concept:\"attr:A21 the meme frames women as available for s\">0.000000",
+    "concept:\"pants-yoga-bad@img\">-0.070562",
+    "concept:\"hooker-drug-all@img\">0.023781"
+   ],
+   "weight": 0.498514324426651
+  },
+  {
+   "literals": [
+    "concept:\"pants-yoga-bad@img\">-0.097788",
+    "concept:\"asian-comic-cooking@img\">-0.073843",
+    "concept:\"Q5:a split screen contrasting an attractive girl with an allegedly ugly one to mock the latter@img\">0.061952"
+   ],
+   "weight": 0.7119489312171936
+  }
+ ]
+}

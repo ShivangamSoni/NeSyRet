@@ -1,0 +1,6 @@
+{
+  "_writer": "<initial>", "_date": "<yyyy-mm-dd>",
+  "other_harm": ["", "", "", ""],
+  "benign": ["", "", "", ""],
+  "near_miss": ["", "", "", ""]
+}

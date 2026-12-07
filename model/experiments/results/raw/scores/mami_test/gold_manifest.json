@@ -1,0 +1,182 @@
+{
+ "B4s clip_logreg": {
+  "file": "gold_B4s_clip_logreg.npz",
+  "ndcg@10": 0.563,
+  "ndcg@20": 0.5172,
+  "ap": 0.3905,
+  "r@50": 0.2946,
+  "implicit_r@20": 0.0497,
+  "generated": "2026-09-14 10:34"
+ },
+ "M2f concept_logreg": {
+  "file": "gold_M2f_concept_logreg.npz",
+  "ndcg@10": 0.5216,
+  "ndcg@20": 0.4855,
+  "ap": 0.3727,
+  "r@50": 0.303,
+  "implicit_r@20": 0.0449,
+  "generated": "2026-09-14 10:34"
+ },
+ "attr head": {
+  "file": "gold_attr_head.npz",
+  "ndcg@10": 0.7664,
+  "ndcg@20": 0.7078,
+  "ap": 0.5372,
+  "r@50": 0.4143,
+  "implicit_r@20": 0.1259,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules clip": {
+  "file": "gold_rules_clip.npz",
+  "ndcg@10": 0.4501,
+  "ndcg@20": 0.4462,
+  "ap": 0.3474,
+  "r@50": 0.2921,
+  "implicit_r@20": 0.037,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules clip greedy": {
+  "file": "gold_rules_clip_greedy.npz",
+  "ndcg@10": 0.4895,
+  "ndcg@20": 0.4526,
+  "ap": 0.3476,
+  "r@50": 0.2967,
+  "implicit_r@20": 0.0602,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules clip hard": {
+  "file": "gold_rules_clip_hard.npz",
+  "ndcg@10": 0.1895,
+  "ndcg@20": 0.1801,
+  "ap": 0.1736,
+  "r@50": 0.1601,
+  "implicit_r@20": 0.0197,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both": {
+  "file": "gold_rules_both.npz",
+  "ndcg@10": 0.7986,
+  "ndcg@20": 0.7258,
+  "ap": 0.5484,
+  "r@50": 0.433,
+  "implicit_r@20": 0.1549,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both greedy": {
+  "file": "gold_rules_both_greedy.npz",
+  "ndcg@10": 0.7901,
+  "ndcg@20": 0.7202,
+  "ap": 0.5296,
+  "r@50": 0.4262,
+  "implicit_r@20": 0.157,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both hard": {
+  "file": "gold_rules_both_hard.npz",
+  "ndcg@10": 0.403,
+  "ndcg@20": 0.4228,
+  "ap": 0.3354,
+  "r@50": 0.3027,
+  "implicit_r@20": 0.1029,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both unbounded": {
+  "file": "gold_rules_both_unbounded.npz",
+  "ndcg@10": 0.822,
+  "ndcg@20": 0.7292,
+  "ap": 0.5547,
+  "r@50": 0.453,
+  "implicit_r@20": 0.1727,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both 3x3": {
+  "file": "gold_rules_both_3x3.npz",
+  "ndcg@10": 0.778,
+  "ndcg@20": 0.7106,
+  "ap": 0.5291,
+  "r@50": 0.4241,
+  "implicit_r@20": 0.1675,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both 8x4": {
+  "file": "gold_rules_both_8x4.npz",
+  "ndcg@10": 0.8065,
+  "ndcg@20": 0.7387,
+  "ap": 0.5496,
+  "r@50": 0.4326,
+  "implicit_r@20": 0.142,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both bank_only": {
+  "file": "gold_rules_both_bank_only.npz",
+  "ndcg@10": 0.7561,
+  "ndcg@20": 0.7033,
+  "ap": 0.5317,
+  "r@50": 0.427,
+  "implicit_r@20": 0.1646,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both prompts_only": {
+  "file": "gold_rules_both_prompts_only.npz",
+  "ndcg@10": 0.7564,
+  "ndcg@20": 0.7038,
+  "ap": 0.5315,
+  "r@50": 0.438,
+  "implicit_r@20": 0.1196,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both random": {
+  "file": "gold_rules_both_random.npz",
+  "ndcg@10": 0.7114,
+  "ndcg@20": 0.6768,
+  "ap": 0.5238,
+  "r@50": 0.4359,
+  "implicit_r@20": 0.0961,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both max_modality": {
+  "file": "gold_rules_both_max_modality.npz",
+  "ndcg@10": 0.7754,
+  "ndcg@20": 0.7232,
+  "ap": 0.5486,
+  "r@50": 0.4353,
+  "implicit_r@20": 0.1455,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both prompts_A": {
+  "file": "gold_rules_both_prompts_A.npz",
+  "ndcg@10": 0.7455,
+  "ndcg@20": 0.6987,
+  "ap": 0.5335,
+  "r@50": 0.4347,
+  "implicit_r@20": 0.1367,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both prompts_B": {
+  "file": "gold_rules_both_prompts_B.npz",
+  "ndcg@10": 0.7582,
+  "ndcg@20": 0.699,
+  "ap": 0.5357,
+  "r@50": 0.4298,
+  "implicit_r@20": 0.1374,
+  "generated": "2026-09-14 10:34"
+ },
+ "rules both prompts_author": {
+  "file": "gold_rules_both_prompts_author.npz",
+  "ndcg@10": 0.7358,
+  "ndcg@20": 0.6858,
+  "ap": 0.5367,
+  "r@50": 0.4465,
+  "implicit_r@20": 0.1428,
+  "generated": "2026-09-14 10:34"
+ },
+ "fusion a=0.8": {
+  "file": "gold_fusion_a0.8.npz",
+  "ndcg@10": 0.6723,
+  "ndcg@20": 0.6056,
+  "ap": 0.4497,
+  "r@50": 0.3449,
+  "implicit_r@20": 0.0475,
+  "generated": "2026-09-14 10:34"
+ }
+}

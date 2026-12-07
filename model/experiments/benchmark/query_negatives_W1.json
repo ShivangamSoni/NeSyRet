@@ -1,0 +1,22 @@
+{
+  "_writer": "W1",
+  "_date": "2026-09-14",
+  "other_harm": [
+    "A meme showing a Black man with a caption making fun of his intelligence because of his race.",
+    "A post mocking gay men as weak and unwanted because they are gay.",
+    "A joke portraying disabled people as incapable of basic tasks because of their disability.",
+    "A meme claiming people of a particular religion are dangerous or stupid because of their faith."
+  ],
+  "benign": [
+    "A meme about forgetting why you walked into a room.",
+    "A picture of a cat sitting at a laptop with a caption about working from home.",
+    "A joke about having too much coffee before a morning meeting.",
+    "A meme comparing two pizza toppings and asking followers to pick their favorite."
+  ],
+  "near_miss": [
+    "A meme celebrating a woman who becomes the first person in her family to graduate from university.",
+    "A joke about men being hopeless at folding fitted sheets and making a mess of the bedroom.",
+    "A meme about a woman choosing to stay single because she enjoys her independence, presented positively.",
+    "A lighthearted post about women comparing skincare routines and recommending products to each other."
+  ]
+}

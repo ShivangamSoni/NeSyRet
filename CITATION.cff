@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or the test collection, please cite the paper."
+title: "NeSyRet: Explainable Neuro-Symbolic Retrieval and Ranking of Memes by Harm Concept"
+type: software
+license: MIT
+authors:
+  - given-names: Shivangam
+    family-names: Soni
+  - given-names: Ashima
+    family-names: Sood
+  - given-names: Sahil
+    family-names: Sharma
+  - given-names: Ramesh
+    family-names: Narwal
+  - given-names: Kushal
+    family-names: Kanwar
+preferred-citation:
+  type: conference-paper
+  title: "NeSyRet: Explainable Neuro-Symbolic Retrieval and Ranking of Memes by Harm Concept"
+  authors:
+    - given-names: Shivangam
+      family-names: Soni
+    - given-names: Ashima
+      family-names: Sood
+    - given-names: Sahil
+      family-names: Sharma
+    - given-names: Ramesh
+      family-names: Narwal
+    - given-names: Kushal
+      family-names: Kanwar
+  collection-title: "Advances in Information Retrieval: 49th European Conference on Information Retrieval (ECIR 2027)"
+  collection-type: proceedings
+  conference:
+    name: "49th European Conference on Information Retrieval (ECIR 2027)"
+  publisher:
+    name: "Springer"
+  year: 2027

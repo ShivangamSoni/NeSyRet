@@ -1,0 +1,66 @@
+{
+ "bank": "mami_l14g_k200",
+ "generated": "2026-09-14 12:05",
+ "query_concepts": {
+  "Q1": [
+   "women-woman-abuse",
+   "feminism-wave-activists",
+   "feminist-feminists-angry"
+  ],
+  "Q2": [
+   "pay-equal-gap",
+   "women-rights-equal",
+   "women-woman-abuse"
+  ],
+  "Q3": [
+   "don-women-objectified",
+   "feminism-wave-activists",
+   "women-woman-abuse"
+  ],
+  "Q4": [
+   "feminism-wave-activists",
+   "women-woman-abuse",
+   "women-rights-equal"
+  ],
+  "Q5": [
+   "don-women-objectified",
+   "feminism-wave-activists",
+   "women-rights-equal"
+  ],
+  "Q6": [
+   "women-woman-abuse",
+   "pay-equal-gap",
+   "feminism-wave-activists"
+  ],
+  "Q7": [
+   "don-women-objectified",
+   "women-woman-abuse",
+   "feminism-wave-activists"
+  ],
+  "Q8": [
+   "feminism-wave-activists",
+   "feminist-feminists-angry",
+   "women-rights-equal"
+  ],
+  "Q9": [
+   "women-woman-abuse",
+   "feminism-wave-activists",
+   "don-women-objectified"
+  ],
+  "Q10": [
+   "feminism-wave-activists",
+   "women-woman-abuse",
+   "don-women-objectified"
+  ],
+  "Q11": [
+   "women-woman-abuse",
+   "feminism-wave-activists",
+   "feminism-isn-about"
+  ],
+  "Q12": [
+   "women-woman-abuse",
+   "feminism-wave-activists",
+   "don-women-objectified"
+  ]
+ }
+}

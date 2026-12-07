@@ -1,0 +1,17 @@
+{
+ "collection": "wbms_ocr",
+ "n": 2118,
+ "systems": [
+  "B1 bm25_text",
+  "B1 bm25_text+cap",
+  "B2 dense_text+cap",
+  "B3 clip_img",
+  "B3 clip_txt",
+  "B3 clip_sum",
+  "B7 category"
+ ],
+ "notes": {},
+ "bank": "mami_l14g_k200",
+ "prompts_file": "features/prompts/predicates_blind_union.json",
+ "generated": "2026-09-11 22:24"
+}

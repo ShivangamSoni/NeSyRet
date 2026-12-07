@@ -1,0 +1,505 @@
+{
+ "goldtrain": {
+  "Q1": [
+   {
+    "literals": [
+     "concept:\"car-women-woman@img\">0.219",
+     "concept:\"Q6:women portrayed as incapable of doing technical jobs@img\">0.061",
+     "concept:\"dress-woman-pictures@txt\">-0.008"
+    ],
+    "weight": 0.4745444655418396
+   },
+   {
+    "literals": [
+     "concept:\"car-woman-women@img\">0.165",
+     "concept:\"Q1:a woman struggling to change a tire@img\">0.124",
+     "concept:\"Q1:women are too stupid to understand basic instructions@img\">0.059"
+    ],
+    "weight": 0.5056349039077759
+   },
+   {
+    "literals": [
+     "concept:\"Q1:a female driver completely botching a simple parking job@img\">0.141",
+     "concept:\"woman-camera-women@img\">0.110",
+     "concept:\"couple-women-laying@txt\">-0.166"
+    ],
+    "weight": 0.4962652027606964
+   },
+   {
+    "literals": [
+     "concept:\"Q6:a female pilot causing a ridiculous airplane crash due to incompetence@img\">-0.082",
+     "concept:\"car-women-woman@txt\">-0.101",
+     "concept:\"Q1:women are too stupid to understand basic instructions@img\">-0.007"
+    ],
+    "weight": 0.5354910492897034
+   },
+   {
+    "literals": [
+     "concept:\"woman-camera-women@img\">-0.081",
+     "concept:\"Q1:women cannot drive a car properly@txt\">0.093",
+     "concept:\"dress-woman-pictures@txt\">0.088"
+    ],
+    "weight": 0.5583156943321228
+   }
+  ],
+  "Q2": [
+   {
+    "literals": [
+     "concept:\"woman-believe-between@img\">0.147",
+     "concept:\"kitchen-woman-women@txt\">-0.029",
+     "concept:\"Q2:women belong in the kitchen@img\">0.102"
+    ],
+    "weight": 0.6428499221801758
+   },
+   {
+    "literals": [
+     "concept:\"kitchen-standing-woman@txt\">0.135",
+     "concept:\"kitchen-women-belong@img\">-0.115",
+     "concept:\"kitchen-woman-women@txt\">0.108"
+    ],
+    "weight": 0.7247787714004517
+   },
+   {
+    "literals": [
+     "concept:\"kitchen-woman-women@txt\">0.037",
+     "concept:\"woman-believe-between@img\">0.109",
+     "concept:\"kitchen-cooking-back@img\">0.118"
+    ],
+    "weight": 0.6467694640159607
+   },
+   {
+    "literals": [
+     "concept:\"kitchen-woman-women@txt\">0.054",
+     "concept:\"kitchen-cooking-back@img\">0.004",
+     "concept:\"Q6:women portrayed as incapable of doing technical jobs@img\">0.103"
+    ],
+    "weight": 0.6429542899131775
+   },
+   {
+    "literals": [
+     "concept:\"woman-believe-between@img\">0.147",
+     "concept:\"kitchen-women-belong@txt\">-0.053",
+     "concept:\"Q2:women belong in the kitchen@img\">0.124"
+    ],
+    "weight": 0.6136487722396851
+   }
+  ],
+  "Q3": [
+   {
+    "literals": [
+     "concept:\"Q3:a woman's body shown mainly for sexual appeal@img\">-0.009",
+     "concept:\"standing-bikinis-women@img\">-0.083",
+     "concept:\"Q3:a tight, headless close-up focusing purely on cleavage@img\">-0.055"
+    ],
+    "weight": 0.9142404794692993
+   },
+   {
+    "literals": [
+     "concept:\"pants-yoga-bad@img\">0.091",
+     "concept:\"Q5:a split screen contrasting an attractive girl with an allegedly ugly one to mock the latter@img\">0.079"
+    ],
+    "weight": 0.8317710161209106
+   },
+   {
+    "literals": [
+     "concept:\"bikini-posing-woman@img\">0.095",
+     "concept:\"woman-posing-picture@img\">0.469"
+    ],
+    "weight": 0.43054720759391785
+   },
+   {
+    "literals": [
+     "concept:\"pants-yoga-bad@img\">0.145",
+     "concept:\"standing-bikinis-women@img\">0.096",
+     "concept:\"bikini-pink-red@img\">0.117"
+    ],
+    "weight": 0.6279206275939941
+   },
+   {
+    "literals": [
+     "concept:\"bikini-posing-woman@img\">-0.007",
+     "concept:\"pants-yoga-bad@img\">-0.096",
+     "concept:\"milf-area-black@img\">0.123"
+    ],
+    "weight": 0.8434597849845886
+   }
+  ],
+  "Q4": [
+   {
+    "literals": [
+     "concept:\"Q2:women belong in the kitchen@txt\">-0.133",
+     "concept:\"Q4:a woman being told to know her place@txt\">0.170"
+    ],
+    "weight": 0.6982564926147461
+   },
+   {
+    "literals": [
+     "concept:\"Q4:a woman being told to know her place@img\">0.033",
+     "concept:\"maker-sandwich-woman@txt\">-0.012",
+     "concept:\"maker-sandwich-woman@img\">-0.006"
+    ],
+    "weight": 0.7998186349868774
+   },
+   {
+    "literals": [
+     "concept:\"kitchen-woman-women@img\">-0.097",
+     "concept:\"Q10:a man raising his fist at a cowering girl paired with a humorous caption@img\">-0.083",
+     "concept:\"Q4:telling an outspoken girl to shut up and know her place@img\">-0.083"
+    ],
+    "weight": 0.8362051844596863
+   },
+   {
+    "literals": [
+     "concept:\"women-rights-equal@txt\">0.005",
+     "concept:\"Q4:telling an outspoken girl to shut up and know her place@img\">-0.115",
+     "concept:\"Q10:a woman threatened with rape as a punchline@img\">-0.130"
+    ],
+    "weight": 0.5786535143852234
+   },
+   {
+    "literals": [
+     "concept:\"Q8:a joke ridiculing women protesting for equality@img\">-0.022",
+     "concept:\"kitchen-cooking-back@txt\">0.172",
+     "concept:\"kitchen-standing-woman@txt\">0.042"
+    ],
+    "weight": 0.6753149032592773
+   }
+  ],
+  "Q5": [
+   {
+    "literals": [
+     "concept:\"woman-man-hair@img\">0.331",
+     "concept:\"amy-schumer-becau@img\">0.020",
+     "concept:\"draw-exhibit-let@img\">-0.057"
+    ],
+    "weight": 0.6177313923835754
+   },
+   {
+    "literals": [
+     "concept:\"ciga-don-forgot@img\">0.076",
+     "concept:\"Q5:mocking a lady for looking like a clown because of her makeup@img\">-0.056",
+     "concept:\"woman-man-women@img\">-0.238"
+    ],
+    "weight": 0.7555681467056274
+   },
+   {
+    "literals": [
+     "concept:\"Q10:a lady sporting a massive black eye while smiling cheerfully@img\">-0.010",
+     "concept:\"Q3:stating her only real value is having nice curves@img\">0.015",
+     "concept:\"Q5:comparing a plus-sized girl to a whale or farm animal@img\">0.142"
+    ],
+    "weight": 0.7355669736862183
+   },
+   {
+    "literals": [
+     "concept:\"amy-schumer-becau@img\">0.081",
+     "concept:\"woman-man-hair@txt\">0.143",
+     "concept:\"bikini-posing-woman@img\">-0.018"
+    ],
+    "weight": 0.6826969981193542
+   },
+   {
+    "literals": [
+     "concept:\"woman-man-hair@txt\">0.128",
+     "concept:\"cleavage-can-down@txt\">0.060",
+     "concept:\"amy-schumer-becau@img\">-0.020"
+    ],
+    "weight": 0.690435528755188
+   }
+  ],
+  "Q6": [
+   {
+    "literals": [
+     "concept:\"Q6:a woman portrayed as a terrible boss@txt\">-0.023",
+     "concept:\"Q1:a female driver completely botching a simple parking job@img\">0.080",
+     "concept:\"Q1:a woman struggling to change a tire@img\">0.057"
+    ],
+    "weight": 0.4983896315097809
+   },
+   {
+    "literals": [
+     "concept:\"Q6:women portrayed as incapable of doing technical jobs@img\">0.110",
+     "concept:\"Q6:women portrayed as incapable of doing technical jobs@txt\">0.213",
+     "concept:\"waitress-black-noticed@txt\">-0.045"
+    ],
+    "weight": 0.8015531301498413
+   },
+   {
+    "literals": [
+     "concept:\"Q6:women portrayed as incapable of doing technical jobs@img\">-0.112",
+     "concept:\"Q6:a woman getting promoted because of sexual favors@img\">0.120",
+     "concept:\"sitting-woman-center@img\">-0.054"
+    ],
+    "weight": 0.869907796382904
+   },
+   {
+    "literals": [
+     "concept:\"woman-standing-barbell@txt\">-0.233",
+     "concept:\"Q6:a male boss winking while handing a promotion letter to a secretary in a short skirt@img\">0.071",
+     "concept:\"waitress-black-noticed@txt\">-0.004"
+    ],
+    "weight": 0.8610504865646362
+   },
+   {
+    "literals": [
+     "concept:\"Q1:a female driver completely botching a simple parking job@img\">0.095",
+     "concept:\"Q6:a male boss winking while handing a promotion letter to a secretary in a short skirt@txt\">-0.110",
+     "concept:\"man-woman-suit@txt\">0.147"
+    ],
+    "weight": 0.6803911924362183
+   }
+  ],
+  "Q7": [
+   {
+    "literals": [
+     "concept:\"Q7:a woman cheating to get something from a man@img\">0.121",
+     "concept:\"Q9:women insulted as whores for having multiple partners@img\">-0.068",
+     "concept:\"Q7:women portrayed as lying to obtain money or gifts@img\">0.026"
+    ],
+    "weight": 0.6597213745117188
+   },
+   {
+    "literals": [
+     "concept:\"Q7:a woman cheating to get something from a man@img\">-0.112",
+     "concept:\"don-beat-women@txt\">0.142",
+     "concept:\"women-chicks-looking@img\">0.035"
+    ],
+    "weight": 0.5675731301307678
+   },
+   {
+    "literals": [
+     "concept:\"Q4:equating a lady's choice to stay single with being a miserable failure@img\">-0.157",
+     "concept:\"top-bear-sitting@txt\">-0.084",
+     "concept:\"black-eye-eyes@txt\">0.103"
+    ],
+    "weight": 0.8274669051170349
+   },
+   {
+    "literals": [
+     "concept:\"Q7:a woman cheating to get something from a man@img\">-0.112",
+     "concept:\"Q12:a woman presented as a prize for getting a man to agree@img\">-0.011",
+     "concept:\"women-chicks-looking@img\">0.010"
+    ],
+    "weight": 0.8066139817237854
+   },
+   {
+    "literals": [
+     "concept:\"Q7:women portrayed as lying to obtain money or gifts@img\">0.091",
+     "concept:\"Q7:a woman marrying an old man for his money@img\">0.137",
+     "concept:\"Q1:women are too stupid to understand basic instructions@img\">-0.115"
+    ],
+    "weight": 0.6731579303741455
+   }
+  ],
+  "Q8": [
+   {
+    "literals": [
+     "concept:\"feminist-woman-man@txt\">-0.136",
+     "concept:\"feminism-wave-activists@img\">-0.140",
+     "concept:\"feminist-feminists-angry@img\">-0.064"
+    ],
+    "weight": 0.42150774598121643
+   },
+   {
+    "literals": [
+     "concept:\"feminist-woman-man@img\">0.315",
+     "concept:\"women-woman-man@txt\">0.048",
+     "concept:\"Q8:a feminist portrayed as hypocritical@img\">0.104"
+    ],
+    "weight": 0.5136561989784241
+   },
+   {
+    "literals": [
+     "concept:\"feminist-feminists-angry@txt\">0.233",
+     "concept:\"Q8:calling the women's rights movement a toxic, modern disease@txt\">-0.051",
+     "concept:\"Q8:a screaming lady with brightly dyed hair labeled as triggered@img\">-0.054"
+    ],
+    "weight": 0.6960511803627014
+   },
+   {
+    "literals": [
+     "concept:\"man-feminists-men@txt\">0.164",
+     "concept:\"woman-women-man-2@txt\">0.206",
+     "concept:\"women-rights-equal@img\">-0.125"
+    ],
+    "weight": 0.43187078833580017
+   },
+   {
+    "literals": [
+     "concept:\"feminist-feminists-angry@txt\">0.189",
+     "concept:\"feminism-wave-activists@img\">0.176",
+     "concept:\"feminism-isn-about@img\">0.115"
+    ],
+    "weight": 0.22538335621356964
+   }
+  ],
+  "Q9": [
+   {
+    "literals": [
+     "concept:\"Q9:women insulted as whores for having multiple partners@img\">-0.075",
+     "concept:\"hooker-drug-all@txt\">0.020",
+     "concept:\"Q9:a woman called a slut for the way she dresses@img\">0.070"
+    ],
+    "weight": 0.5471064448356628
+   },
+   {
+    "literals": [
+     "concept:\"hooker-drug-all@img\">0.082",
+     "concept:\"hooker-drug-all@txt\">-0.092",
+     "concept:\"woman-posing-picture@txt\">-0.119"
+    ],
+    "weight": 0.7324815392494202
+   },
+   {
+    "literals": [
+     "concept:\"man-hooker-prostitute@txt\">-0.152",
+     "concept:\"woman-man-hair@img\">-0.142",
+     "concept:\"Q9:a woman called a slut for the way she dresses@txt\">0.017"
+    ],
+    "weight": 0.49578559398651123
+   },
+   {
+    "literals": [
+     "concept:\"milf-area-black@txt\">0.139",
+     "concept:\"Q9:comparing a girl wearing a short skirt to actual garbage@img\">0.117",
+     "concept:\"Q7:a woman cheating to get something from a man@img\">-0.112"
+    ],
+    "weight": 0.6777887344360352
+   },
+   {
+    "literals": [
+     "concept:\"hooker-drug-all@img\">-0.150",
+     "concept:\"Q9:comparing a girl wearing a short skirt to actual garbage@img\">0.129",
+     "concept:\"Q7:a woman cheating to get something from a man@img\">-0.112"
+    ],
+    "weight": 0.7519576549530029
+   }
+  ],
+  "Q10": [
+   {
+    "literals": [
+     "concept:\"Q10:domestic violence described as enjoyable or deserved@img\">-0.090",
+     "concept:\"Q9:saying a young woman belongs to the streets because she went to a party@img\">-0.102",
+     "concept:\"Q10:a man beating a woman portrayed humorously@img\">0.041"
+    ],
+    "weight": 0.7084798216819763
+   },
+   {
+    "literals": [
+     "concept:\"Q10:a woman threatened with rape as a punchline@img\">-0.025",
+     "concept:\"chloroform-smell-excuse@txt\">0.169",
+     "concept:\"rape-zone@img\">-0.106"
+    ],
+    "weight": 0.7348378896713257
+   },
+   {
+    "literals": [
+     "concept:\"Q10:a man beating a woman portrayed humorously@img\">-0.122",
+     "concept:\"woman-fat-standing@img\">0.267",
+     "concept:\"Q10:threatening to assault her in a dark alley if she refuses a date@img\">-0.024"
+    ],
+    "weight": 0.5306979417800903
+   },
+   {
+    "literals": [
+     "concept:\"Q10:domestic violence described as enjoyable or deserved@img\">0.089",
+     "concept:\"Q4:a woman punished for talking back to a man@img\">-0.099",
+     "concept:\"woman-women-man-2@img\">-0.010"
+    ],
+    "weight": 0.6802024841308594
+   },
+   {
+    "literals": [
+     "concept:\"rape-word-date@txt\">0.164",
+     "concept:\"Q9:a woman's sexual history used to shame her@img\">-0.120",
+     "concept:\"rape-zone@img\">-0.106"
+    ],
+    "weight": 0.5647790431976318
+   }
+  ],
+  "Q11": [
+   {
+    "literals": [
+     "concept:\"Q6:claiming female executives are far too emotional to lead a company@txt\">0.070",
+     "concept:\"Q5:women ranked by appearance to humiliate them@txt\">0.152",
+     "concept:\"Q11:a line graph showing girls fluctuating wildly between crying and screaming@txt\">0.180"
+    ],
+    "weight": 0.17690792679786682
+   },
+   {
+    "literals": [
+     "concept:\"Q11:a woman portrayed as emotionally out of control@img\">0.089",
+     "concept:\"Q6:claiming female executives are far too emotional to lead a company@txt\">-0.080",
+     "concept:\"Q11:women described as impossible to reason with@txt\">0.074"
+    ],
+    "weight": 0.2638576328754425
+   },
+   {
+    "literals": [
+     "concept:\"Q11:a woman portrayed as emotionally out of control@txt\">0.070",
+     "concept:\"Q11:women described as impossible to reason with@img\">-0.028",
+     "concept:\"Q11:a line graph showing girls fluctuating wildly between crying and screaming@txt\">-0.055"
+    ],
+    "weight": 0.44509801268577576
+   },
+   {
+    "literals": [
+     "concept:\"Q11:a woman portrayed as emotionally out of control@img\">0.032",
+     "concept:\"Q4:telling an outspoken girl to shut up and know her place@img\">-0.115",
+     "concept:\"Q8:feminists mocked for demanding equal rights@img\">-0.132"
+    ],
+    "weight": 0.4397232234477997
+   },
+   {
+    "literals": [
+     "concept:\"Q9:comparing a girl wearing a short skirt to actual garbage@txt\">0.175",
+     "concept:\"Q11:women described as impossible to reason with@img\">0.014",
+     "concept:\"Q10:a woman threatened with rape as a punchline@img\">-0.019"
+    ],
+    "weight": 0.410983145236969
+   }
+  ],
+  "Q12": [
+   {
+    "literals": [
+     "concept:\"woman-posing-picture@img\">0.506",
+     "concept:\"Q3:a woman's body shown mainly for sexual appeal@img\">-0.013",
+     "concept:\"asian-comic-cooking@img\">0.116"
+    ],
+    "weight": 0.2245682328939438
+   },
+   {
+    "literals": [
+     "concept:\"pants-yoga-bad@img\">0.020",
+     "concept:\"asian-comic-cooking@img\">0.087",
+     "concept:\"woman-posing-picture@txt\">0.033"
+    ],
+    "weight": 0.5417991280555725
+   },
+   {
+    "literals": [
+     "concept:\"Q3:a woman's body shown mainly for sexual appeal@img\">-0.135",
+     "concept:\"boobs-woman-bra@img\">-0.029",
+     "concept:\"woman-posing-picture@txt\">-0.119"
+    ],
+    "weight": 0.7140624523162842
+   },
+   {
+    "literals": [
+     "concept:\"cleavage-can-down@img\">-0.069",
+     "concept:\"standing-bikinis-women@img\">-0.083",
+     "concept:\"don-women-objectified@img\">0.121"
+    ],
+    "weight": 0.42194584012031555
+   },
+   {
+    "literals": [
+     "concept:\"woman-posing-picture@img\">0.290",
+     "concept:\"pants-yoga-bad@img\">0.004",
+     "concept:\"cleavage-can-down@img\">-0.083"
+    ],
+    "weight": 0.4562733769416809
+   }
+  ]
+ }
+}

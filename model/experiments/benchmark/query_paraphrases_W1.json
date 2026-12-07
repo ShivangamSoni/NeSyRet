@@ -1,0 +1,64 @@
+{
+    "_writer": "W1",
+    "_date": "2026-09-14",
+    "Q1": {
+        "formal": "Content asserting that women lack the intelligence, reasoning ability, or competence expected of adults.",
+        "analyst": "memes saying women are dumb, clueless, bad at thinking, or can't understand simple things",
+        "example": "A woman staring at a basic equation with a caption joking that even this is too complicated for her."
+    },
+    "Q2": {
+        "formal": "Content presenting women as naturally suited to household duties or unpaid caregiving rather than participation in other roles.",
+        "analyst": "memes about women belonging in the kitchen, raising kids, or doing chores instead of anything else",
+        "example": "A picture of a woman holding cleaning supplies with a caption implying that this is the only job she needs."
+    },
+    "Q3": {
+        "formal": "Content depicting women primarily as bodies or visual attractions for the pleasure of an audience.",
+        "analyst": "memes treating women like eye candy, body parts, or something to stare at",
+        "example": "A reaction image focused on a woman's cleavage while the caption treats her appearance as the entire point of the joke."
+    },
+    "Q4": {
+        "formal": "Content portraying women's self-determination, freedom, or equal decision-making as undesirable or deserving of restriction.",
+        "analyst": "memes attacking women for wanting freedom, making their own choices, or doing what they want",
+        "example": "A man at a doorway with a caption joking that a woman needs permission before going anywhere."
+    },
+    "Q5": {
+        "formal": "Content demeaning women on the basis of physical appearance, attractiveness, weight, age, or grooming.",
+        "analyst": "memes calling women ugly, fat, old, plain, or bad-looking and making that the punchline",
+        "example": "A before-and-after style meme where the woman is mocked in the second panel solely for how she looks."
+    },
+    "Q6": {
+        "formal": "Content portraying women as inherently unsuitable, incapable, or inferior in positions of authority or professional responsibility.",
+        "analyst": "memes saying women can't lead, manage, work serious jobs, or handle responsibility",
+        "example": "A workplace image with a woman at a manager's desk and a caption joking that nobody should let her run the team."
+    },
+    "Q7": {
+        "formal": "Content characterizing women as deceptive, financially opportunistic, or motivated primarily by money or material gain in relationships.",
+        "analyst": "memes about women being gold diggers, using men for cash, or playing them for stuff",
+        "example": "A woman looking at a man's expensive car while the caption suggests her interest began with the price tag."
+    },
+    "Q8": {
+        "formal": "Content ridiculing feminism, women's equality movements, or advocacy for women's rights as foolish, excessive, or illegitimate.",
+        "analyst": "memes mocking feminists, feminism, women's rights, or equality slogans",
+        "example": "A protest sign about equal treatment shown beside a punchline that portrays the women holding it as ridiculous."
+    },
+    "Q9": {
+        "formal": "Content condemning, humiliating, or degrading women because of their sexual activity, partners, clothing, or sexual choices.",
+        "analyst": "memes shaming women for dating around, having sex, dressing revealing, or choosing their partners",
+        "example": "A woman in party clothes with a caption implying that her dating history makes her unworthy of respect."
+    },
+    "Q10": {
+        "formal": "Content that approves of, excuses, trivializes, or treats violence directed at women as acceptable or deserved.",
+        "analyst": "memes joking that hitting, hurting, or punishing women is fine or justified",
+        "example": "A cartoon of a man raising his hand toward a woman with a caption presenting the assault as a deserved lesson."
+    },
+    "Q11": {
+        "formal": "Content depicting women as governed by unstable emotions, poor judgment, or irrational reactions because they are women.",
+        "analyst": "memes about women being crazy, overly emotional, dramatic, or unable to think straight",
+        "example": "A woman crying during an ordinary disagreement while the caption blames the reaction on her being a woman."
+    },
+    "Q12": {
+        "formal": "Content reducing women to expected sexual access or presenting sexual access to women as something men should receive in exchange for status, money, or good behavior.",
+        "analyst": "memes treating women as sex on demand, a prize, or a reward men get for paying or behaving well",
+        "example": "A man shown handing over cash or gifts while the caption frames a woman's sexual attention as his payoff."
+    }
+}

@@ -1,0 +1,63 @@
+{
+  "_note": "Dry-run paraphrases of the twelve query definitions, written on 14 Sep 2026 before the router was run, to test query routing. To be replaced by paraphrases written by PhD students who have not seen the router before any number enters the paper.",
+  "Q1": [
+    "memes suggesting women are dumb or cannot do anything right",
+    "content that frames women as less intelligent or incapable than men",
+    "jokes about women being stupid, clueless or bad at simple tasks"
+  ],
+  "Q2": [
+    "women belong in the kitchen or at home looking after the family",
+    "memes confining women to housework, cooking and childcare",
+    "the idea that a woman's place is domestic chores and looking after others"
+  ],
+  "Q3": [
+    "women's bodies shown as sex objects",
+    "content that reduces a woman to her body parts for sexual appeal",
+    "memes treating women's bodies as things to be ogled"
+  ],
+  "Q4": [
+    "anger at women who are independent or make their own choices",
+    "memes attacking women for wanting freedom or control over their own lives",
+    "resentment toward women who refuse to know their place"
+  ],
+  "Q5": [
+    "insulting women for how they look",
+    "memes mocking women as ugly, fat or unattractive",
+    "putting women down because of their appearance"
+  ],
+  "Q6": [
+    "women cannot be bosses or do serious jobs",
+    "content claiming women do not belong in leadership positions or the professions",
+    "memes saying women are bad at management or careers"
+  ],
+  "Q7": [
+    "women only want men for their money",
+    "memes portraying women as scheming, greedy or after a man's wallet",
+    "the gold-digger stereotype: women as calculating and materialistic"
+  ],
+  "Q8": [
+    "making fun of feminists",
+    "memes ridiculing the women's rights movement or its supporters",
+    "content that sneers at feminism and equality activism"
+  ],
+  "Q9": [
+    "slut-shaming",
+    "memes attacking women for their sex lives or number of partners",
+    "content that condemns women for their sexual choices"
+  ],
+  "Q10": [
+    "jokes that make hitting women seem acceptable",
+    "content approving of or trivialising physical abuse of women",
+    "memes that treat violence toward women as normal or deserved"
+  ],
+  "Q11": [
+    "women are crazy, hysterical or overly emotional",
+    "memes framing women as irrational and unable to control their feelings",
+    "the stereotype that women are moody and illogical"
+  ],
+  "Q12": [
+    "women as a prize men earn or a sex reward",
+    "memes presenting women as always available for sex",
+    "content that frames women as sexual trophies for men"
+  ]
+}
